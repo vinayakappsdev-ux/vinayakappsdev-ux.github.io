@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vinayak Mishra portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a frontend engineering manager and React Native developer. Visitors see an illustrated hero of a phone app and web dashboard, a colour-coded career timeline drawn to scale, experience, projects, tech stack, services and a resume summary, then get in touch. Deep navy hero with blue, teal, coral and amber accents over clean white sections, like a modern developer or agency profile.">
+<meta name="claude:search" content="A personal portfolio website for a frontend engineering manager and React Native developer. Visitors see an illustrated hero of a phone app and web dashboard, a colour-coded career timeline drawn to scale, experience, projects, tech stack, services and a resume summary, then get in touch. Light white and soft gray design with blue, teal, coral and amber accents, like a modern developer or agency profile.">
 <meta name="description" content="Vinayak Dutt Mishra, Frontend Engineering Manager and React Native lead with 14+ years building mobile and web products.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -12,11 +12,11 @@
 /* VOICE a senior engineer's own site: confident and polished, with some colour and life
    IDEA a product launch page where the product is Vinayak: the devices he builds for, the apps he shipped
    PICTURE an illustrated phone app in front of a web dashboard, both drawn in the page's colours; career band to scale below
-   COLOUR deep navy hero #0a1430; white sections; blue #2f6bff leads, teal #18b7a0, coral #ff6b5a, amber #ffb938 as company and section accents
+   COLOUR light theme only: white and soft gray #f4f5f7 sections, ink #111827; blue #2f6bff leads, teal #18b7a0, coral #ff6b5a, amber #ffb938 as company and section accents
    TYPE Plus Jakarta Sans 800 headings, 500 text
    LAYOUT hero: text left, devices right, career band across the bottom; stats card overlaps the hero edge; phone stacks text, devices, band */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1226);--bg2:light-dark(#f4f7fc,#0f1730);--card:light-dark(#ffffff,#121c3a);--ink:light-dark(#0c1630,#e9eefb);--mute:light-dark(#56627d,#9aa6c4);--line:light-dark(#e2e8f3,#22305a);--blue:#2f6bff;--teal:#18b7a0;--coral:#ff6b5a;--amber:#ffb938;--hero:#0a1430;--hero2:#111e45}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--bg2:#f4f5f7;--card:#ffffff;--ink:#111827;--mute:#5b6472;--line:#e4e7ec;--blue:#2f6bff;--teal:#18b7a0;--coral:#ff6b5a;--amber:#ffb938;--hero:#f4f5f7;--hero2:#eceef2}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16.5px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
@@ -30,35 +30,35 @@ p{margin:0 0 12px}
 .band{padding-block:clamp(48px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .alt{background:var(--bg2)}
 .lede{color:var(--mute);max-width:60ch;margin:0 0 36px}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--hero) 94%,transparent);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff14}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--hero) 94%,transparent);backdrop-filter:blur(8px);color:var(--ink);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;padding:12px max(5vw,16px)}
 nav b{font-weight:800;font-size:18px;margin-right:auto;display:flex;align-items:center;gap:10px}
-nav b i{font-style:normal;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--teal));font-size:14px}
-nav a{text-decoration:none;color:#b9c4e4;font-weight:600;font-size:15px;padding:6px 0}
-nav a:hover{color:#fff}
+nav b i{font-style:normal;color:#fff;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--teal));font-size:14px}
+nav a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;padding:6px 0}
+nav a:hover{color:var(--blue)}
 a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
-.hero{background:radial-gradient(800px 420px at 85% 30%,#1d3a8a55,transparent 70%),var(--hero);color:#fff;padding-bottom:120px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero{background:radial-gradient(800px 420px at 85% 30%,#2f6bff14,transparent 70%),var(--hero);color:var(--ink);padding-bottom:120px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#11182709 1px,transparent 1px),linear-gradient(90deg,#11182709 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
 .hero .wrap{position:relative}
 .top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px 48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#cfe0ff;background:#ffffff12;border:1px solid #ffffff22;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;margin-bottom:20px}
 .badge i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px #18b7a033}
-.role{font-size:clamp(18px,2vw,22px);font-weight:700;margin:14px 0 14px;color:var(--amber)}
-.intro{color:#c3cde8;font-size:17px;max-width:56ch}
+.role{font-size:clamp(18px,2vw,22px);font-weight:700;margin:14px 0 14px;color:var(--blue)}
+.intro{color:var(--mute);font-size:17px;max-width:56ch}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid #ffffff33;color:#fff;white-space:nowrap}
-.btn.p{background:var(--blue);border-color:var(--blue);box-shadow:0 8px 24px #2f6bff55}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);white-space:nowrap}
+.btn.p{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 8px 24px #2f6bff55}
 .btn:hover{transform:translateY(-1px)}
 .art{position:relative;aspect-ratio:13/10}
 .art svg{position:absolute;inset:0;width:100%;height:100%}
 .career{margin-top:48px}
-.cap{display:flex;justify-content:space-between;font-size:14px;color:#9fb0db;margin-bottom:10px;font-weight:600}
+.cap{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-bottom:10px;font-weight:600}
 .track{display:flex;gap:4px;height:58px}
 .seg{border-radius:10px;display:flex;align-items:flex-end;padding:8px 12px;color:#0a1430;font-size:13px;font-weight:700;line-height:1.2;overflow:hidden}
 .seg span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.axis{position:relative;height:22px;margin-top:8px;font-size:13px;color:#8796c2}
+.axis{position:relative;height:22px;margin-top:8px;font-size:13px;color:var(--mute)}
 .axis span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums}
-.stats{position:relative;margin:-72px auto 0;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 40px #0a143022}
+.stats{position:relative;margin:-72px auto 0;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 36px #1118271a}
 .stats div{padding:24px}
 .stats div+div{border-left:1px solid var(--line)}
 .stats strong{display:block;font-size:clamp(30px,3.6vw,42px);font-weight:800;line-height:1;white-space:nowrap}
@@ -67,11 +67,11 @@ a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:
 .tl{list-style:none;margin:0;padding:0;position:relative}
 .tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
 .tl>li{position:relative;display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:6px 36px;padding:0 0 22px 40px}
-.tl>li::before{content:"";position:absolute;left:0;top:22px;width:16px;height:16px;border-radius:50%;background:var(--k);box-shadow:0 0 0 5px var(--bg2)}
+.tl>li::before{content:"";position:absolute;left:0;top:22px;width:16px;height:16px;border-radius:50%;background:var(--k);box-shadow:0 0 0 5px var(--bg)}
 .tl .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;border-top:4px solid var(--k)}
 .when{font-size:15px;font-weight:700;padding-top:16px;white-space:nowrap;color:var(--mute)}
 .co{font-weight:700;margin:2px 0 10px;color:var(--k)}
-:root:not([data-theme=dark]) .co{filter:brightness(.8)}
+.co{filter:brightness(.8)}
 .tl ul{margin:0;padding-left:18px;color:var(--mute)}
 .tl ul li{margin:4px 0}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
@@ -97,14 +97,14 @@ a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:
 .res dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr)}
 .res dt,.res dd{padding:13px 0;border-top:1px solid var(--line);margin:0}
 .res dt{color:var(--mute);padding-right:28px}
-.contact{background:linear-gradient(120deg,#1f4fe0,var(--blue) 55%,#2a8bff);color:#fff}
+.contact{background:var(--bg2);color:var(--ink);border-top:1px solid var(--line)}
 .cwrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
-.contact .lede{color:#dbe6ff;margin:0}
+.contact .lede{color:var(--mute);margin:0}
 .links{display:grid;gap:12px}
-.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:0 22px;border-radius:14px;text-decoration:none;font-weight:700;background:#ffffff1f;border:1px solid #ffffff40}
-.links a span{font-weight:500;font-size:14px;overflow-wrap:anywhere;text-align:right;color:#e6edff}
-.links a:hover{background:#ffffff33}
-footer{background:var(--hero);color:#9fb0db;font-size:14px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:0 22px;border-radius:14px;text-decoration:none;font-weight:700;background:#fff;border:1px solid var(--line)}
+.links a span{font-weight:500;font-size:14px;overflow-wrap:anywhere;text-align:right;color:var(--mute)}
+.links a:hover{border-color:var(--blue)}
+footer{background:#fff;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:900px){.grid3,.skg{grid-template-columns:repeat(2,minmax(0,1fr))}.res,.cwrap{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.art{max-width:560px}}
 @media(max-width:600px){
@@ -139,24 +139,24 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="art" aria-hidden="true">
   <svg viewBox="0 0 520 400">
    <defs>
-    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16244f"/><stop offset="1" stop-color="#0e1a3d"/></linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fafbfc"/></linearGradient>
     <linearGradient id="ph" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#18b7a0"/></linearGradient>
    </defs>
    <!-- browser dashboard -->
-   <rect x="20" y="30" width="400" height="270" rx="16" fill="url(#scr)" stroke="#2c3d78"/>
-   <rect x="20" y="30" width="400" height="34" rx="16" fill="#1c2b5c"/><rect x="20" y="50" width="400" height="14" fill="#1c2b5c"/>
+   <rect x="20" y="30" width="400" height="270" rx="16" fill="url(#scr)" stroke="#dfe3ea"/>
+   <rect x="20" y="30" width="400" height="34" rx="16" fill="#eef0f4"/><rect x="20" y="50" width="400" height="14" fill="#eef0f4"/>
    <circle cx="42" cy="47" r="5" fill="#ff6b5a"/><circle cx="60" cy="47" r="5" fill="#ffb938"/><circle cx="78" cy="47" r="5" fill="#18b7a0"/>
-   <rect x="110" y="40" width="200" height="14" rx="7" fill="#0e1a3d"/>
-   <rect x="36" y="80" width="80" height="204" rx="10" fill="#132150"/>
-   <g fill="#2a3c7a"><rect x="48" y="96" width="56" height="8" rx="4"/><rect x="48" y="116" width="44" height="8" rx="4"/><rect x="48" y="136" width="50" height="8" rx="4"/><rect x="48" y="156" width="38" height="8" rx="4"/></g>
+   <rect x="110" y="40" width="200" height="14" rx="7" fill="#fff"/>
+   <rect x="36" y="80" width="80" height="204" rx="10" fill="#f3f5f8"/>
+   <g fill="#d7dce5"><rect x="48" y="96" width="56" height="8" rx="4"/><rect x="48" y="116" width="44" height="8" rx="4"/><rect x="48" y="136" width="50" height="8" rx="4"/><rect x="48" y="156" width="38" height="8" rx="4"/></g>
    <rect x="48" y="96" width="56" height="8" rx="4" fill="#2f6bff"/>
-   <rect x="130" y="80" width="130" height="60" rx="10" fill="#132150"/><rect x="142" y="94" width="50" height="7" rx="3.5" fill="#2a3c7a"/><rect x="142" y="110" width="70" height="16" rx="5" fill="#ffb938"/>
-   <rect x="272" y="80" width="132" height="60" rx="10" fill="#132150"/><rect x="284" y="94" width="50" height="7" rx="3.5" fill="#2a3c7a"/><rect x="284" y="110" width="58" height="16" rx="5" fill="#18b7a0"/>
-   <rect x="130" y="152" width="274" height="132" rx="10" fill="#132150"/>
+   <rect x="130" y="80" width="130" height="60" rx="10" fill="#f3f5f8"/><rect x="142" y="94" width="50" height="7" rx="3.5" fill="#d7dce5"/><rect x="142" y="110" width="70" height="16" rx="5" fill="#ffb938"/>
+   <rect x="272" y="80" width="132" height="60" rx="10" fill="#f3f5f8"/><rect x="284" y="94" width="50" height="7" rx="3.5" fill="#d7dce5"/><rect x="284" y="110" width="58" height="16" rx="5" fill="#18b7a0"/>
+   <rect x="130" y="152" width="274" height="132" rx="10" fill="#f3f5f8"/>
    <g id="bars"></g>
    <!-- phone -->
    <g class="float">
-    <rect x="330" y="90" width="160" height="300" rx="28" fill="#0a1430" stroke="#3a4f95" stroke-width="2"/>
+    <rect x="330" y="90" width="160" height="300" rx="28" fill="#1f2937" stroke="#1f2937" stroke-width="2" fill-opacity="1"/>
     <rect x="340" y="100" width="140" height="280" rx="20" fill="#f4f7fc"/>
     <rect x="390" y="106" width="40" height="8" rx="4" fill="#0a1430"/>
     <rect x="340" y="100" width="140" height="86" rx="20" fill="url(#ph)"/><rect x="340" y="160" width="140" height="26" fill="url(#ph)"/>
@@ -279,7 +279,7 @@ const comps='Mobile architecture and system design, frontend architecture, team 
 
 const $=id=>document.getElementById(id);
 /* hero art details */
-const hb=[48,72,60,96,84,110,92];$('bars').innerHTML=hb.map((h,i)=>`<rect x="${146+i*36}" y="${270-h}" width="22" height="${h}" rx="5" fill="${i===5?'#2f6bff':'#2a3c7a'}"/>`).join('');
+const hb=[48,72,60,96,84,110,92];$('bars').innerHTML=hb.map((h,i)=>`<rect x="${146+i*36}" y="${270-h}" width="22" height="${h}" rx="5" fill="${i===5?'#2f6bff':'#c9d6f5'}"/>`).join('');
 $('rows').innerHTML=[0,1,2].map(i=>`<rect x="352" y="${198+i*46}" width="116" height="38" rx="10" fill="#fff" stroke="#e2e8f3"/><circle cx="370" cy="${217+i*46}" r="10" fill="${['#ff6b5a','#ffb938','#18b7a0'][i]}"/><rect x="388" y="${210+i*46}" width="60" height="6" rx="3" fill="#0a1430"/><rect x="388" y="${221+i*46}" width="40" height="5" rx="2.5" fill="#b8c2d8"/>`).join('');
 /* career band */
 const M={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};
