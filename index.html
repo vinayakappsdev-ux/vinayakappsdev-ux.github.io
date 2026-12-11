@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinayak Mishra portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a frontend engineering manager and React Native developer. Visitors read about work experience, tech stack, services offered, selected projects and a resume summary, then get in touch. Deep navy page with a colour-coded grid of build cells as the hero picture, like a weather chart or contribution heatmap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a personal website: confident, calm, technical
+   IDEA a weather chart of a developer's work: every cell a week of shipping, coloured by intensity
+   PICTURE full-bleed grid of colour-coded build cells behind the hero, name in its quiet corner, legend bar = stack
+   COLOUR navy #0b1433 ground in both themes; scale #3b4fd8, #4fc1c6, #f7e463, #e8452c; white ink
+   TYPE Red Hat Display 800 + Red Hat Text
+   LAYOUT laptop: hero band with grid filling right two thirds, text left over plain sky; sections as full-width bands. phone: title, grid strip, buttons */
+:root{color-scheme:dark;--bg:#0b1433;--bg2:#111c45;--line:#25336b;--ink:#f4f6ff;--mute:#a9b3d9;--c1:#3b4fd8;--c2:#4fc1c6;--c3:#f7e463;--c4:#e8452c}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:800;margin-bottom:12px}
+h3{font-size:20px;font-weight:800}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.alt{background:var(--bg2)}
+.lede{color:var(--mute);max-width:62ch;margin-bottom:32px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-family:"Red Hat Display";font-weight:800;font-size:19px;margin-right:auto}
+nav a{text-decoration:none;color:var(--mute);font-weight:500;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.sample{display:block;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px);font-size:14px;color:#1a1a1a;background:var(--c3)}
+.hero{position:relative;overflow:hidden;min-height:min(86svh,760px);display:grid;align-items:end}
+.hero .fig{position:absolute;inset:0}
+.hero .fig svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .txt{position:relative;max-width:560px;padding:28px;background:color-mix(in srgb,var(--bg) 92%,transparent);border:1px solid var(--line);border-radius:14px}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:800}
+.role{font-size:20px;color:var(--c2);font-weight:700;margin:14px 0 10px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.p{background:var(--c3);color:#141414;border-color:var(--c3)}
+.btn:hover{filter:brightness(1.1)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--c2);outline-offset:3px}
+.legend{position:relative;margin-top:26px}
+.legend .bar{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3),var(--c4))}
+.legend .lab{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:28px}
+.stats div{background:var(--bg);padding:18px 20px}
+.stats strong{display:block;font:800 clamp(30px,4vw,42px)/1 "Red Hat Display";white-space:nowrap}
+.stats span{color:var(--mute);font-size:14px}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:8px 32px;padding:0 0 34px 28px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:4px;background:var(--k)}
+.when{color:var(--mute);font-size:14px;white-space:nowrap}
+.co{color:var(--c2);font-weight:700;margin:4px 0 8px}
+.tl ul{margin:6px 0 0;padding-left:18px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:28px 40px}
+.sk{display:grid;grid-template-columns:minmax(0,1fr) 7em;align-items:center;gap:4px 12px;margin:10px 0}
+.sk .m{height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.sk .m i{display:block;height:100%;border-radius:5px}
+.sk small{grid-column:1/-1;color:var(--mute);font-size:13px;margin-top:-2px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.alt .card{background:var(--bg2)}
+.card p{color:var(--mute)}
+.ico{width:44px;height:44px;margin-bottom:8px}
+.proj .card{padding:0;overflow:hidden}
+.proj .art{height:150px}
+.proj .art svg{width:100%;height:100%;display:block}
+.proj .in{padding:20px 22px 22px}
+.res{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px}
+.res dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 20px}
+.res dt{color:var(--mute)}
+.res dd{margin:0}
+.contact{text-align:left;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 20px;border:1px solid var(--line);border-radius:12px;text-decoration:none;font-weight:700}
+.links a span{color:var(--mute);font-weight:400;font-size:14px;overflow-wrap:anywhere}
+.links a:hover{border-color:var(--c2)}
+.pl{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0 0}
+.pl a{color:var(--c2);font-weight:700;min-height:28px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:900px){.res,.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+ nav a{font-size:15px}
+ .hero{min-height:0;display:block;padding-top:0}
+ .hero .fig{position:relative;height:200px;margin:0 calc(-1*max(5vw,16px)) 18px}
+ .hero .txt{padding:0;background:none;border:0}
+ .tl li{grid-template-columns:minmax(0,1fr);padding-left:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cell{animation:none!important}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+ <b>Vinayak Mishra</b>
+ <a href="#experience">Experience</a><a href="#stack">Stack</a><a href="#services">Services</a><a href="#work">Work</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="band hero">
+ <div class="fig" aria-hidden="true"><svg id="heat"></svg></div>
+ <div class="wrap" style="width:100%">
+  <div class="txt">
+   <h1>Vinayak Dutt Mishra</h1>
+   <p class="role">Frontend Engineering Manager and React Native lead</p>
+   <p>I've spent 14+ years building and shipping mobile and web products end to end, from architecture to release and production support. Today I lead frontend delivery for Bima Sugam, a government insurance platform.</p>
+   <div class="btns"><a class="btn p" href="#contact">Work with me</a><a class="btn" href="#resume">View resume</a></div>
+   <div class="legend" aria-hidden="true"><div class="bar"></div><div class="lab"><span>Architect</span><span>Build</span><span>Ship</span><span>Support</span></div></div>
+  </div>
+ </div>
+</header>
+
+<section class="band alt" id="experience"><div class="wrap">
+ <h2>Experience</h2>
+ <p class="lede">From setting up a company's first Android team in 2012 to leading frontend delivery on a national insurance platform.</p>
+ <div class="stats" id="stats"></div>
+ <ol class="tl" id="tl" style="margin-top:40px"></ol>
+</div></section>
+
+<section class="band" id="stack"><div class="wrap">
+ <h2>Tech stack</h2>
+ <p class="lede">React Native at the core, backed by native Android and modern React web development.</p>
+ <div class="grid3" id="sk"></div>
+</div></section>
+
+<section class="band alt" id="services"><div class="wrap">
+ <h2>Services</h2>
+ <p class="lede">Ways I can help, whether you need a full app built, a team led, or one hard problem solved.</p>
+ <div class="grid3" id="sv"></div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap proj">
+ <h2>Selected work</h2>
+ <p class="lede">15+ apps shipped across insurance, news, eCommerce, chat, events, health and enterprise CRM.</p>
+ <div class="grid3" id="pj"></div>
+</div></section>
+
+<section class="band alt" id="resume"><div class="wrap res">
+ <div>
+  <h2>Resume</h2>
+  <p class="lede">The short version. Email me for the full PDF.</p>
+  <dl id="rs"></dl>
+ </div>
+ <div class="card">
+  <h3>Education</h3>
+  <p id="ed"></p>
+  <h3 style="margin-top:14px">Core competencies</h3>
+  <p id="ce"></p>
+ </div>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap contact">
+ <div>
+  <h2>Let's build something</h2>
+  <p class="lede" style="margin-bottom:0">Have an app to build, a frontend team that needs a lead, or a product that needs to ship? Get in touch.</p>
+ </div>
+ <div class="links">
+  <a href="mailto:vinayak.d.mishra@gmail.com">Email <span>vinayak.d.mishra@gmail.com</span></a>
+  <a href="https://www.linkedin.com/in/vinayak-mishra-dev/" target="_blank" rel="noopener">LinkedIn <span>in/vinayak-mishra-dev</span></a>
+ </div>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>© 2026 Vinayak Mishra</span><a href="#top" onclick="scrollTo(0,0);return false">Back to top</a></div></footer>
+
+<script>
+{
+const K=['var(--c1)','var(--c2)','var(--c3)','var(--c4)'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---- Content: from Vinayak's resume ---- */
+const stats=[['14+','Years building mobile and web products'],['15+','Apps shipped to Play Store and App Store'],['6','Companies'],['7','Developers and vendors led today']];
+const jobs=[
+ {when:'Jun 2025 to now',title:'Manager',co:'Protean eGov Technologies',pts:['Lead end-to-end frontend delivery for Bima Sugam, the government insurance platform, managing 5 developers and 2 external vendors.','Own the React Native app architecture and the React.js web portal, from requirements and estimation to production release.','Introduced code review and testing practices across in-house and vendor teams.','Main technical point of contact for stakeholders: requirements, progress reporting and risk escalation.','Launched the Bima Sugam app and web portal to production.'],tags:['React Native','React.js','Team leadership','Vendor management']},
+ {when:'Jun 2021 to Jun 2025',title:'Software Engineer',co:'Editorji Technologies',pts:['Owned end-to-end development of the Editorji and Hook mobile apps (Android and iOS) and the Editorji TV app on WebOS.','Built the Hook CMS admin dashboard with Next.js, TypeScript and Tailwind CSS.','Implemented advanced caching to cut load times and improve retention.','Integrated third-party APIs and SDKs, and partnered with QA and UI/UX to ship stable releases.'],tags:['React Native','Next.js','TypeScript','WebOS']},
+ {when:'May 2020 to Apr 2021',title:'Senior Mobile Application Developer',co:'Delimp Technologies',pts:['Delivered cross-platform apps with React Native and Ionic, including eCommerce apps on Magento 2 and polling apps.','Led projects from requirement analysis to release and managed client communication.'],tags:['React Native','Ionic','Magento 2']},
+ {when:'Jul 2019 to Mar 2020',title:'Senior Software Engineer',co:'Jiyo India',pts:['Built real-time audio and video chat features for a social dating app.','Worked with backend teams to design and stabilise API workflows, and guided developers.'],tags:['Real-time A/V','APIs']},
+ {when:'Apr 2017 to Jul 2019',title:'Senior Software Engineer',co:'Dataman Computer System',pts:['Led and mentored a team of 4 mobile developers.','Delivered enterprise apps for clients including Astral Pipes and Goldiee Masale, including field-force CRM apps with location tracking and push notifications.'],tags:['Android','Google Maps','FCM']},
+ {when:'Feb 2012 to Apr 2017',title:'Senior Software Engineer',co:'Triffort Technologies',pts:['Set up the company\'s Android development capability.','Built chat-based, social networking and IoT-enabled apps focused on real-time interaction.'],tags:['Android','Java','Sockets','IoT']}
+];
+const stack=[
+ {g:'Mobile',items:['React Native (Android and iOS)','Native Android','Ionic']},
+ {g:'Web',items:['React.js','Next.js','HTML and CSS','Tailwind CSS']},
+ {g:'Languages',items:['JavaScript','TypeScript','Java','Kotlin']},
+ {g:'Data',items:['SQL','SQLite','MongoDB','RoomDB']},
+ {g:'Analytics and messaging',items:['Firebase Analytics','Google Analytics','CleverTap','AppsFlyer','Firebase Cloud Messaging','OneSignal','Crashlytics']},
+ {g:'Tools and delivery',items:['Git','Bitbucket','Jira','Confluence','Android Studio','Xcode','Postman','Paytm payments']}
+];
+const services=[
+ ['React Native app development','Android and iOS apps from one codebase, from architecture to store release and post-launch support.','phone'],
+ ['Web apps and dashboards','React.js and Next.js portals and admin dashboards with responsive, maintainable UI.','web'],
+ ['Frontend team leadership','Lead in-house and vendor teams with clear estimates, code review and release discipline.','talk'],
+ ['Mobile architecture review','Review an app\'s structure, API integration and release process, with a practical plan to fix it.','ui'],
+ ['Performance and stability','Caching, load-time and crash fixes for apps that feel slow or break in production.','fix'],
+ ['Third-party integrations','Analytics, push notifications, payments, maps and SDKs wired in correctly.','api']
+];
+const projects=[
+ {t:'Bima Sugam',d:'Government insurance platform. Led frontend delivery of the React Native app and React.js web portal to production.',tags:['React.js','React Native'],links:[['bimasugam.co.in','https://www.bimasugam.co.in/']]},
+ {t:'Editorji and Editorji TV',d:'News app with continuous feature releases, plus a TV app built for large screens on WebOS.',tags:['React Native','React.js','WebOS'],links:[['Play Store','https://play.google.com/store/apps/details?id=com.app.editorji'],['App Store','https://apps.apple.com/us/app/editorji-latest-news-in-india/id1385353252']]},
+ {t:'Hook app and Hook CMS',d:'Cross-platform app on Android and iOS, with a scalable content management dashboard behind it.',tags:['React Native','Next.js','TypeScript','Tailwind CSS'],links:[['Hook CMS','https://devcms.thehook.digital/']]},
+ {t:'Grahaak field and distributor apps',d:'Enterprise CRM apps for field and distributor teams, with location tracking and notifications.',tags:['Android','Google Maps','FCM'],links:[['Play Store','https://play.google.com/store/apps/details?id=com.dm.crmdm_app']]},
+ {t:'CUDDLL, Come Together',d:'Real-time social app with messaging and location features.',tags:['Android','Sockets','Google Maps'],links:[['Play Store','https://play.google.com/store/apps/details?id=com.androidapp.cuddll']]},
+ {t:'More published apps',d:'IEBF Event App, Parth Health Studio, Velona Cuddlies, Curious Poll, SMORE, Lakshya for Goldiee Group, DPoints, Ledger Pro, Y-Like, DMT App and Tic Tac Toe.',tags:['React Native','Ionic','Android'],links:[]}
+];
+const resume=[['Current role','Manager, Protean eGov Technologies'],['Experience','14+ years, since 2012'],['Focus','React Native, React.js and Next.js'],['Leadership','Leads 5 developers and 2 vendors'],['Domains','Insurance, news, eCommerce, real-time chat, events, health, enterprise CRM']];
+const edu='MCA, Indira Gandhi National Open University, 2015. BA, Allahabad University, 2009.';
+const comps='Mobile architecture and system design, frontend architecture, team leadership and mentoring, vendor and stakeholder management, performance optimisation, technical delivery, code quality and review, Agile release management.';
+/* ---- end content ---- */
+
+const $=id=>document.getElementById(id);
+$('stats').innerHTML=stats.map(s=>`<div><strong>${esc(s[0])}</strong><span>${esc(s[1])}</span></div>`).join('');
+$('tl').innerHTML=jobs.map((j,i)=>`<li style="--k:${K[(3-i)%4]}"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.title)}</h3><div class="co">${esc(j.co)}</div><ul>${j.pts.map(p=>`<li style="all:revert;margin:2px 0">${esc(p)}</li>`).join('')}</ul><div class="tags">${j.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div></li>`).join('');
+$('sk').innerHTML=stack.map((g,i)=>`<div class="card" style="border-top:4px solid ${K[i%4]}"><h3>${esc(g.g)}</h3><div class="tags">${g.items.map(t=>`<span class="tag" style="color:var(--ink);font-size:14px">${esc(t)}</span>`).join('')}</div></div>`).join('');
+const ic={
+ phone:'<rect x="13" y="4" width="18" height="36" rx="4" fill="none" stroke="var(--c2)" stroke-width="3"/><circle cx="22" cy="34" r="2" fill="var(--c3)"/>',
+ web:'<rect x="4" y="8" width="36" height="28" rx="4" fill="none" stroke="var(--c2)" stroke-width="3"/><path d="M4 16h36" stroke="var(--c2)" stroke-width="3"/><circle cx="9" cy="12" r="1.5" fill="var(--c3)"/>',
+ api:'<circle cx="10" cy="22" r="5" fill="var(--c3)"/><circle cx="34" cy="10" r="5" fill="none" stroke="var(--c2)" stroke-width="3"/><circle cx="34" cy="34" r="5" fill="none" stroke="var(--c2)" stroke-width="3"/><path d="M15 20l14-8M15 24l14 8" stroke="var(--c2)" stroke-width="3"/>',
+ ui:'<rect x="5" y="5" width="15" height="15" rx="3" fill="var(--c3)"/><rect x="24" y="5" width="15" height="15" rx="3" fill="none" stroke="var(--c2)" stroke-width="3"/><rect x="5" y="24" width="34" height="15" rx="3" fill="none" stroke="var(--c2)" stroke-width="3"/>',
+ fix:'<path d="M30 6a9 9 0 0 0-9 12L7 32l5 5 14-14a9 9 0 0 0 12-9l-6 6-5-1-1-5z" fill="none" stroke="var(--c2)" stroke-width="3" stroke-linejoin="round"/><circle cx="11" cy="33" r="2" fill="var(--c3)"/>',
+ talk:'<path d="M6 8h32v20H20l-8 7v-7H6z" fill="none" stroke="var(--c2)" stroke-width="3" stroke-linejoin="round"/><path d="M13 16h18M13 21h11" stroke="var(--c3)" stroke-width="3"/>'
+};
+$('sv').innerHTML=services.map(s=>`<div class="card"><svg class="ico" viewBox="0 0 44 44" aria-hidden="true">${ic[s[2]]}</svg><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('');
+const art=i=>{let s=i*7919+17,r=()=>(s=s*16807%2147483647)/2147483647,o='';
+ for(let y=0;y<5;y++)for(let x=0;x<14;x++){const v=r();o+=`<rect x="${x*22+4}" y="${y*28+6}" width="18" height="24" rx="3" fill="${K[Math.min(3,Math.floor(v*v*4.6))]}" opacity="${.35+v*.65}"/>`}
+ return `<svg viewBox="0 0 312 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${o}</svg>`};
+$('pj').innerHTML=projects.map((p,i)=>`<div class="card"><div class="art">${art(i+1)}</div><div class="in"><h3>${esc(p.t)}</h3><p style="margin-top:8px">${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>${p.links.length?`<p class="pl">${p.links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</p>`:''}</div></div>`).join('');
+$('rs').innerHTML=resume.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');
+$('ed').textContent=edu;$('ce').textContent=comps;
+
+const s=$('heat');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const c=W<600?16:22,g=4,cols=Math.ceil(W/(c+g)),rows=Math.ceil(H/(c+g));
+ let seed=42,r=()=>(seed=seed*16807%2147483647)/2147483647,o='';
+ for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
+  const fx=x/cols,fy=y/rows,wave=Math.sin(fx*5+fy*3)*.5+.5,v=Math.min(.999,(wave*.7+r()*.45)*(.35+fx*.8)*(.5+fy*.6));
+  if(v<.12)continue;
+  const k=Math.min(3,Math.floor(v*4)),pl=r()<.03&&k>1?' class="cell" style="animation:pulse 3s '+(r()*3).toFixed(2)+'s infinite"':'';
+  o+=`<rect${pl} x="${x*(c+g)}" y="${y*(c+g)}" width="${c}" height="${c}" rx="3" fill="${K[k]}" opacity="${(.25+v*.75).toFixed(2)}"/>`}
+ s.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
