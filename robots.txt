@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vinayakappsdev-ux.github.io/sitemap.xml
