@@ -104,7 +104,7 @@ a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:
 .links a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:0 22px;border-radius:14px;text-decoration:none;font-weight:700;background:#fff;border:1px solid var(--line)}
 .links a span{font-weight:500;font-size:14px;overflow-wrap:anywhere;text-align:right;color:var(--mute)}
 .links a:hover{border-color:var(--blue)}
-.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .quote{margin:0;display:flex;flex-direction:column;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,34px);border-top:5px solid var(--k)}
 .quote.big{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 28px}
 .quote svg{width:40px;height:40px}
@@ -115,7 +115,7 @@ a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:
 .quote figcaption i{flex:none;font-style:normal;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 18%,transparent);color:var(--ink);font-size:15px}
 .quote figcaption span{display:block;font-weight:500;color:var(--mute);font-size:14px;line-height:1.4}
 .quote figcaption span:empty{display:none}
-@media(max-width:760px){.quotes{grid-template-columns:minmax(0,1fr)}.quote.big{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:960px){.quotes{grid-template-columns:minmax(0,1fr)}.quote.big{grid-template-columns:minmax(0,1fr)}}
 footer{background:#fff;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:900px){.grid3,.skg{grid-template-columns:repeat(2,minmax(0,1fr))}.res,.cwrap{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.art{max-width:560px}}
@@ -234,12 +234,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section class="band alt" id="kind-words"><div class="wrap">
  <h2>What colleagues say</h2>
- <p class="lede">Recommendations from my manager, my team and colleagues on LinkedIn.</p>
+ <p class="lede">Recommendations from my manager, my team and colleagues, from LinkedIn.</p>
  <div class="quotes">
   <figure class="quote big" style="--k:var(--blue)">
    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
    <div><blockquote><p>I had the privilege of working closely with Vinayak Mishra for several years, during which he consistently demonstrated exceptional dedication and professionalism. As a senior developer, Vinayak exhibits remarkable technical expertise, a strong work ethic, and a commitment to delivering high-quality software solutions. His ability to analyse complex problems, architect scalable applications, and mentor junior team members has been invaluable to our projects and organisational growth.</p><p>Vinayak is not only proficient in his technical skills but also excels in collaborating across teams, ensuring smooth communication and timely delivery of critical tasks. His proactive approach to learning and adapting to new technologies keeps him at the forefront of industry trends, making him a significant asset to any development team.</p></blockquote>
    <figcaption><i>RY</i><div>Ravinder Kumar Yadav<span>Senior DevOps Engineer, AI and Cloud Platform Architect</span><span>Managed Vinayak directly</span></div></figcaption></div>
+  </figure>
+  <figure class="quote" style="--k:var(--amber)">
+   <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
+   <div><blockquote><p>Vinayak is an exceptional developer skilled in React Native (both Android &amp; iOS) and Next.js. He consistently delivers clean, efficient, and scalable solutions while maintaining a strong focus on user experience. His professionalism, problem-solving ability, and collaborative attitude make him a valuable asset to any team. Highly recommended!</p></blockquote>
+   <figcaption><i>SC</i><div>Shubham Chaurasia<span>Performance Marketing Manager, RP-Sanjiv Goenka Group media (Hook, MensXP, iDiva, Editorji)</span><span>Worked with Vinayak on the same team</span></div></figcaption></div>
   </figure>
   <figure class="quote" style="--k:var(--teal)">
    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
