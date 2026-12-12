@@ -104,14 +104,18 @@ a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:
 .links a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:0 22px;border-radius:14px;text-decoration:none;font-weight:700;background:#fff;border:1px solid var(--line)}
 .links a span{font-weight:500;font-size:14px;overflow-wrap:anywhere;text-align:right;color:var(--mute)}
 .links a:hover{border-color:var(--blue)}
-.quote{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 32px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(24px,4vw,44px);border-left:5px solid var(--teal)}
-.quote svg{width:48px;height:48px}
-.quote blockquote{margin:0;font-size:clamp(18px,2vw,21px);line-height:1.6;font-weight:500}
-.quote blockquote p{margin:0 0 14px}
-.quote figcaption{margin-top:18px;display:flex;align-items:center;gap:12px;font-weight:700}
-.quote figcaption i{font-style:normal;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--teal) 18%,transparent);color:#0f766e}
-.quote figcaption span{display:block;font-weight:500;color:var(--mute);font-size:14px}
-@media(max-width:600px){.quote{grid-template-columns:minmax(0,1fr)}}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.quote{margin:0;display:flex;flex-direction:column;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,34px);border-top:5px solid var(--k)}
+.quote.big{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 28px}
+.quote svg{width:40px;height:40px}
+.quote blockquote{margin:0;font-size:17px;line-height:1.65}
+.quote.big blockquote{font-size:clamp(17px,1.8vw,19px)}
+.quote blockquote p{margin:0 0 12px}
+.quote figcaption{margin-top:auto;padding-top:8px;display:flex;align-items:center;gap:12px;font-weight:700}
+.quote figcaption i{flex:none;font-style:normal;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 18%,transparent);color:var(--ink);font-size:15px}
+.quote figcaption span{display:block;font-weight:500;color:var(--mute);font-size:14px;line-height:1.4}
+.quote figcaption span:empty{display:none}
+@media(max-width:760px){.quotes{grid-template-columns:minmax(0,1fr)}.quote.big{grid-template-columns:minmax(0,1fr)}}
 footer{background:#fff;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:900px){.grid3,.skg{grid-template-columns:repeat(2,minmax(0,1fr))}.res,.cwrap{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.art{max-width:560px}}
@@ -230,17 +234,24 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section class="band alt" id="kind-words"><div class="wrap">
  <h2>What colleagues say</h2>
- <p class="lede">From a recommendation on LinkedIn.</p>
- <figure class="quote" style="margin:0">
-  <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--teal)"/></svg>
-  <div>
-   <blockquote>
-    <p>I had the opportunity to work with Vinayak and it was a great experience. He is someone you can always rely on when things get challenging. He has strong frontend expertise and pays attention to quality.</p>
-    <p>What I appreciated most was his calm approach to solving problems and ability to guide the team in the right direction. Wishing him continued success ahead!</p>
-   </blockquote>
-   <figcaption><i>K</i><div>Kajal<span>Colleague</span></div></figcaption>
-  </div>
- </figure>
+ <p class="lede">Recommendations from my manager, my team and colleagues on LinkedIn.</p>
+ <div class="quotes">
+  <figure class="quote big" style="--k:var(--blue)">
+   <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
+   <div><blockquote><p>I had the privilege of working closely with Vinayak Mishra for several years, during which he consistently demonstrated exceptional dedication and professionalism. As a senior developer, Vinayak exhibits remarkable technical expertise, a strong work ethic, and a commitment to delivering high-quality software solutions. His ability to analyse complex problems, architect scalable applications, and mentor junior team members has been invaluable to our projects and organisational growth.</p><p>Vinayak is not only proficient in his technical skills but also excels in collaborating across teams, ensuring smooth communication and timely delivery of critical tasks. His proactive approach to learning and adapting to new technologies keeps him at the forefront of industry trends, making him a significant asset to any development team.</p></blockquote>
+   <figcaption><i>RY</i><div>Ravinder Kumar Yadav<span>Senior DevOps Engineer, AI and Cloud Platform Architect</span><span>Managed Vinayak directly</span></div></figcaption></div>
+  </figure>
+  <figure class="quote" style="--k:var(--teal)">
+   <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
+   <div><blockquote><p>I’ve had a great experience working with Vinayak Mishra as my Tech Lead. He is highly knowledgeable, always helpful, and maintains a calm and composed approach in every situation. His guidance and support have helped me learn a lot professionally.</p></blockquote>
+   <figcaption><i>RK</i><div>Radha Kulkarni<span>Software Developer, back-end Java</span><span>Reported to Vinayak directly</span></div></figcaption></div>
+  </figure>
+  <figure class="quote" style="--k:var(--coral)">
+   <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
+   <div><blockquote><p>I had the opportunity to work with Vinayak and it was a great experience. He is someone you can always rely on when things get challenging. He has strong frontend expertise and pays attention to quality.</p><p>What I appreciated most was his calm approach to solving problems and ability to guide the team in the right direction. Wishing him continued success ahead!</p></blockquote>
+   <figcaption><i>K</i><div>Kajal<span>Colleague</span><span></span></div></figcaption></div>
+  </figure>
+ </div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap cwrap">
