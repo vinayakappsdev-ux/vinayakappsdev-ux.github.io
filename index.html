@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vinayak Mishra portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a frontend engineering manager and React Native developer. Visitors see an illustrated hero of a phone app and web dashboard, a colour-coded career timeline drawn to scale, experience, projects, tech stack, services and a resume summary and colleague testimonials, then get in touch. Light white and soft gray design with blue, teal, coral and amber accents, like a modern developer or agency profile.">
+<meta name="claude:search" content="A personal portfolio website for a frontend engineering manager and React Native developer. Visitors see a hero with a phone app mockup and floating stat cards, a colour-coded career timeline drawn to scale, experience, featured projects, tech stack, services, colleague testimonials and a resume summary, then get in touch. Light white and soft gray design with blue, teal, coral and amber accents, like a polished modern developer profile.">
 <meta name="description" content="Vinayak Dutt Mishra, Frontend Engineering Manager and React Native lead with 14+ years building mobile and web products.">
 <link rel="canonical" href="https://vinayakappsdev-ux.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6bff'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EVM%3C/text%3E%3C/svg%3E">
@@ -22,276 +22,337 @@
 <meta name="twitter:image" content="https://vinayakappsdev-ux.github.io/og.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Vinayak Dutt Mishra", "jobTitle": "Frontend Engineering Manager", "worksFor": {"@type": "Organization", "name": "Protean eGov Technologies"}, "url": "https://vinayakappsdev-ux.github.io/", "email": "mailto:vinayak.d.mishra@gmail.com", "sameAs": ["https://www.linkedin.com/in/vinayak-mishra-dev/"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Indira Gandhi National Open University"}, {"@type": "CollegeOrUniversity", "name": "Allahabad University"}], "knowsAbout": ["React Native", "React.js", "Next.js", "TypeScript", "Android", "Kotlin", "Mobile architecture", "Frontend team leadership"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE a senior engineer's own site: confident and polished, with some colour and life
-   IDEA a product launch page where the product is Vinayak: the devices he builds for, the apps he shipped
-   PICTURE an illustrated phone app in front of a web dashboard, both drawn in the page's colours; career band to scale below
-   COLOUR light theme only: white and soft gray #f4f5f7 sections, ink #111827; blue #2f6bff leads, teal #18b7a0, coral #ff6b5a, amber #ffb938 as company and section accents
-   TYPE Plus Jakarta Sans 800 headings, 500 text
-   LAYOUT hero: text left, devices right, career band across the bottom; stats card overlaps the hero edge; phone stacks text, devices, band */
-:root{color-scheme:light;--bg:#ffffff;--bg2:#f4f5f7;--card:#ffffff;--ink:#111827;--mute:#5b6472;--line:#e4e7ec;--blue:#2f6bff;--teal:#18b7a0;--coral:#ff6b5a;--amber:#ffb938;--hero:#f4f5f7;--hero2:#eceef2}
+/* VOICE a senior engineering leader's own site: polished, warm, confident; light and airy
+   IDEA a product launch page where the product is Vinayak: the app he ships, the career that built it
+   PICTURE a phone running a clean app, with floating cards for years, apps shipped and stack; career band to true scale
+   COLOUR white and soft gray #f6f7f9; ink #0e1422; blue #2f6bff leads, teal, coral, amber mark companies and sections
+   TYPE Sora 700 headings, Inter text
+   LAYOUT hero text left, device composition right; then bands that alternate white and gray; phone stacks text, device, band */
+:root{color-scheme:light;--bg:#ffffff;--soft:#f6f7f9;--ink:#0e1422;--ink2:#2a3242;--mute:#5d6576;--line:#e7e9ee;--blue:#2f6bff;--teal:#14b8a6;--coral:#ff6b5a;--amber:#f8b425;--sky:#8fb0ff;--mint:#7fe0cf;--r:20px;--sh:0 1px 2px #0e14220a,0 8px 24px #0e14220d;--sh2:0 2px 4px #0e14220d,0 24px 48px #0e14221a}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 16.5px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-h1,h2,h3{margin:0;text-wrap:balance;letter-spacing:-.02em;line-height:1.08;font-weight:800}
-h1{font-size:clamp(40px,5.4vw,64px)}
-h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:10px}
-h3{font-size:18px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+h1,h2,h3{margin:0;font-family:Sora,Inter,system-ui,sans-serif;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.02}
+h2{font-size:clamp(30px,3.8vw,46px);line-height:1.08}
+h3{font-size:19px;line-height:1.3;letter-spacing:-.015em;font-weight:600}
 p{margin:0 0 12px}
-.wrap{max-width:1180px;margin:0 auto}
-.band{padding-block:clamp(48px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.alt{background:var(--bg2)}
-.lede{color:var(--mute);max-width:60ch;margin:0 0 36px}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--hero) 94%,transparent);backdrop-filter:blur(8px);color:var(--ink);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;padding:12px max(5vw,16px)}
-nav b{font-weight:800;font-size:18px;margin-right:auto;display:flex;align-items:center;gap:10px}
-nav b i{font-style:normal;color:#fff;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--blue),var(--teal));font-size:14px}
-nav a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;padding:6px 0}
-nav a:hover{color:var(--blue)}
-a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
-.hero{background:radial-gradient(800px 420px at 85% 30%,#2f6bff14,transparent 70%),var(--hero);color:var(--ink);padding-bottom:120px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#11182709 1px,transparent 1px),linear-gradient(90deg,#11182709 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
-.hero .wrap{position:relative}
-.top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px 48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;margin-bottom:20px}
-.badge i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px #18b7a033}
-.role{font-size:clamp(18px,2vw,22px);font-weight:700;margin:14px 0 14px;color:var(--blue)}
-.intro{color:var(--mute);font-size:17px;max-width:56ch}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:#fff;color:var(--ink);white-space:nowrap}
-.btn.p{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 8px 24px #2f6bff55}
-.btn:hover{transform:translateY(-1px)}
-.art{position:relative;aspect-ratio:13/10}
-.art svg{position:absolute;inset:0;width:100%;height:100%}
-.career{margin-top:48px}
-.cap{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-bottom:10px;font-weight:600}
-.track{display:flex;gap:4px;height:58px}
-.seg{border-radius:10px;display:flex;align-items:flex-end;padding:8px 12px;color:#0a1430;font-size:13px;font-weight:700;line-height:1.2;overflow:hidden}
-.seg span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.axis{position:relative;height:22px;margin-top:8px;font-size:13px;color:var(--mute)}
-.axis span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums}
-.stats{position:relative;margin:-72px auto 0;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 36px #1118271a}
-.stats div{padding:24px}
-.stats div+div{border-left:1px solid var(--line)}
-.stats strong{display:block;font-size:clamp(30px,3.6vw,42px);font-weight:800;line-height:1;white-space:nowrap}
-.stats span{color:var(--mute);font-size:14px;display:block;margin-top:8px}
-.statw{padding:0 max(5vw,16px)}
-.tl{list-style:none;margin:0;padding:0;position:relative}
-.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
-.tl>li{position:relative;display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:6px 36px;padding:0 0 22px 40px}
-.tl>li::before{content:"";position:absolute;left:0;top:22px;width:16px;height:16px;border-radius:50%;background:var(--k);box-shadow:0 0 0 5px var(--bg)}
-.tl .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;border-top:4px solid var(--k)}
-.when{font-size:15px;font-weight:700;padding-top:16px;white-space:nowrap;color:var(--mute)}
-.co{font-weight:700;margin:2px 0 10px;color:var(--k)}
-.co{filter:brightness(.8)}
-.tl ul{margin:0;padding-left:18px;color:var(--mute)}
-.tl ul li{margin:4px 0}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.tag{font-size:13px;font-weight:600;padding:4px 11px;border-radius:999px;background:color-mix(in srgb,var(--blue) 10%,transparent);color:var(--ink)}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(64px,8vw,112px) max(5vw,18px)}
+.soft{background:var(--soft)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:44px}
+.sh p{color:var(--mute);font-size:17.5px;margin:0;max-width:52ch}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:#ffffffe6;backdrop-filter:saturate(1.6) blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:28px;padding:12px max(5vw,18px);max-width:1290px}
+.logo{display:flex;align-items:center;gap:10px;font:700 17px Sora,sans-serif;text-decoration:none;letter-spacing:-.02em;margin-right:auto;white-space:nowrap}
+.logo i{font-style:normal;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:14px;background:linear-gradient(135deg,var(--blue),var(--teal));box-shadow:0 6px 14px #2f6bff40}
+.links{display:flex;gap:26px}
+.links a{text-decoration:none;color:var(--mute);font-weight:500;font-size:15px;padding:8px 0;white-space:nowrap}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:14px;font-weight:600;font-size:15.5px;text-decoration:none;white-space:nowrap;border:1px solid var(--line);background:#fff;color:var(--ink);transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.btn.p{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.p:hover{background:#1c2436}
+.btn.sm{min-height:42px;padding:0 18px;font-size:14.5px;border-radius:12px}
+.btn svg{width:18px;height:18px}
+a:focus-visible,.btn:focus-visible{outline:3px solid #2f6bff66;outline-offset:3px;border-radius:12px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--soft);padding-top:clamp(48px,6vw,88px);padding-bottom:clamp(56px,6vw,96px)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#0e142214 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000 30%,transparent)}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55}
+.b1{width:420px;height:420px;background:#2f6bff40;right:8%;top:-80px}
+.b2{width:360px;height:360px;background:#14b8a633;right:28%;bottom:-120px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:40px 56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 16px 7px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500;color:var(--ink2);box-shadow:var(--sh);margin-bottom:26px}
+.pill b{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#14b8a61f}
+.pill b::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);animation:ping 2.4s ease-out infinite}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.45;color:var(--ink2);margin:22px 0 14px;max-width:30ch;font-weight:500}
+.lead em{font-style:normal;background:linear-gradient(transparent 62%,#f8b42559 62%)}
+.intro{color:var(--mute);max-width:54ch;font-size:16.5px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cos{margin-top:40px;font-size:14px;color:var(--mute)}
+.cos div{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:10px}
+.cos span{font:600 15px Sora,sans-serif;color:#8a91a0;letter-spacing:-.01em;white-space:nowrap}
+.stage{position:relative;aspect-ratio:1/1.02;max-width:540px;width:100%;justify-self:center}
+.stage>svg{position:absolute;left:21%;top:2%;width:58%;height:96%;filter:drop-shadow(0 30px 40px #0e142229)}
+.fl{position:absolute;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 18px;box-shadow:var(--sh2);display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.3;color:var(--mute);animation:bob 7s ease-in-out infinite}
+.fl strong{display:block;font:700 26px/1 Sora,sans-serif;color:var(--ink);letter-spacing:-.02em;margin-bottom:4px}
+.fl .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none}
+.fl .ic svg{width:22px;height:22px}
+.f1{left:0;top:14%}
+.f2{right:0;top:38%;animation-delay:-2.3s}
+.f3{left:3%;bottom:10%;animation-delay:-4.6s}
+.f2 .chips{display:flex;flex-direction:column;gap:6px}
+.f2 .chips span{font-weight:600;color:var(--ink);font-size:13.5px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.f2 .chips span::before{content:"";width:8px;height:8px;border-radius:3px;background:var(--c)}
+/* career */
+.career{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.track{display:flex;gap:5px;height:64px}
+.seg{border-radius:12px;background:var(--k);position:relative;transition:transform .2s,filter .2s;cursor:default}
+.seg:hover{transform:translateY(-3px);filter:saturate(1.15)}
+.axis{position:relative;height:20px;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;margin-top:-14px}
+.axis span{position:absolute;transform:translateX(-50%)}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 24px}
+.legend div{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.legend i{width:14px;height:14px;border-radius:5px;background:var(--k);flex:none}
+.legend b{font-weight:600;font-size:15px}
+.legend span{margin-left:auto;color:var(--mute);font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+.stat{background:var(--soft);border-radius:var(--r);padding:26px 24px}
+.stat strong{display:block;font:700 clamp(34px,4vw,48px)/1 Sora,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.stat strong em{font-style:normal;color:var(--blue)}
+.stat span{display:block;color:var(--mute);font-size:14.5px;margin-top:10px;line-height:1.45}
+/* experience */
+.exp{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:40px 64px;align-items:start}
+.exp .side{position:sticky;top:110px}
+.exp .side p{color:var(--mute);font-size:17px;margin-top:14px}
+.jobs{display:grid;gap:16px}
+.job{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;transition:box-shadow .25s,transform .25s}
+.job:hover{box-shadow:var(--sh2);transform:translateY(-2px)}
+.mono{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font:700 17px Sora,sans-serif;color:var(--ink);background:color-mix(in srgb,var(--k) 22%,#fff);grid-row:span 3}
+.job .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
+.job .co{font-weight:600;color:var(--ink2);font-size:15.5px}
+.job .when{font-size:14px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.job ul{margin:12px 0 0;padding:0;list-style:none;color:var(--mute);font-size:15.5px}
+.job li{position:relative;padding-left:20px;margin:6px 0}
+.job li::before{content:"";position:absolute;left:2px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--k)}
+.now{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:#0f766e;background:#14b8a61a;padding:3px 10px;border-radius:999px;margin-left:8px;vertical-align:3px;font-family:Inter,sans-serif;letter-spacing:0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.tag{font-size:13px;font-weight:500;padding:4px 11px;border-radius:8px;background:var(--soft);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
+/* work */
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pj{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.pj:hover{box-shadow:var(--sh2);transform:translateY(-4px)}
+.cover{height:168px;position:relative;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--k) 85%,#fff),color-mix(in srgb,var(--k) 45%,#fff))}
+.cover::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff40 1.2px,transparent 1.2px);background-size:16px 16px}
+.cover .ap{position:absolute;left:24px;bottom:-1px;width:86px;height:86px;border-radius:24px 24px 0 0;background:#fff;display:grid;place-items:center}
+.cover .ap b{width:62px;height:62px;border-radius:18px;display:grid;place-items:center;font:700 21px Sora,sans-serif;color:#fff;background:var(--k);box-shadow:0 8px 18px color-mix(in srgb,var(--k) 45%,transparent)}
+.cover .plat{position:absolute;right:18px;top:18px;font-size:12.5px;font-weight:600;background:#ffffffe6;padding:5px 12px;border-radius:999px;color:var(--ink)}
+.pj .in{padding:18px 26px 26px;display:flex;flex-direction:column;flex:1}
+.pj h3{font-size:20px}
+.pj p{color:var(--mute);font-size:15.5px;margin:8px 0 0}
+.pl{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:18px}
+.pl a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:10px;background:var(--soft);border:1px solid var(--line);min-height:40px}
+.pl a:hover{border-color:var(--blue);color:var(--blue)}
+.pj.feat{grid-column:span 2;flex-direction:row}
+.pj.feat .cover{height:auto;width:44%;flex:none}
+.pj.feat .cover .ap{left:auto;right:-1px;bottom:auto;top:50%;transform:translateY(-50%);border-radius:24px 0 0 24px}
+.pj.feat .in{padding:34px 34px 32px}
+.pj.feat h3{font-size:28px}
+.pj.feat p{font-size:17px}
+.more{grid-column:1/-1;background:#fff;border:1px dashed #cfd4dd;border-radius:24px;padding:24px 28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center}
+.more h3{font-size:17px}
+.more .tags{margin:0}
+/* stack + services */
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:6px;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 16px 32px #0a14301a}
-.card p{color:var(--mute);margin:4px 0 0}
-.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;margin-bottom:12px;background:color-mix(in srgb,var(--k) 15%,transparent)}
-.ico svg{width:28px;height:28px}
-.pj{padding:0;overflow:hidden}
-.pj .hd{height:110px;position:relative;background:var(--k);display:flex;align-items:flex-end;justify-content:space-between;padding:16px 20px;overflow:hidden}
-.pj .hd::after{content:"";position:absolute;right:-30px;top:-40px;width:160px;height:160px;border-radius:50%;background:#ffffff26}
-.pj .mono{position:relative;z-index:1;width:54px;height:54px;border-radius:14px;background:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;color:#0a1430;box-shadow:0 6px 16px #0003}
-.pj .plat{position:relative;z-index:1;font-size:12px;font-weight:700;color:#0a1430;background:#ffffffd9;padding:4px 10px;border-radius:999px}
-.pj .in{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
-.pl{display:flex;flex-wrap:wrap;gap:16px;margin-top:auto;padding-top:14px}
-.pl a{color:var(--blue);font-weight:700;font-size:15px;text-decoration:none}
-.pl a:hover{text-decoration:underline}
-.skg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.skg .card{border-left:4px solid var(--k)}
-.res{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:start}
-.res dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr)}
-.res dt,.res dd{padding:13px 0;border-top:1px solid var(--line);margin:0}
-.res dt{color:var(--mute);padding-right:28px}
-.contact{background:var(--bg);color:var(--ink);border-top:1px solid var(--line)}
-.cwrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
-.contact .lede{color:var(--mute);margin:0}
-.links{display:grid;gap:12px}
-.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:0 22px;border-radius:14px;text-decoration:none;font-weight:700;background:#fff;border:1px solid var(--line)}
-.links a span{font-weight:500;font-size:14px;overflow-wrap:anywhere;text-align:right;color:var(--mute)}
-.links a:hover{border-color:var(--blue)}
-.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.quote{margin:0;display:flex;flex-direction:column;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,34px);border-top:5px solid var(--k)}
-.quote.big{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 28px}
-.quote svg{width:40px;height:40px}
-.quote blockquote{margin:0;font-size:17px;line-height:1.65}
-.quote.big blockquote{font-size:clamp(17px,1.8vw,19px)}
-.quote blockquote p{margin:0 0 12px}
-.quote figcaption{margin-top:auto;padding-top:8px;display:flex;align-items:center;gap:12px;font-weight:700}
-.quote figcaption i{flex:none;font-style:normal;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 18%,transparent);color:var(--ink);font-size:15px}
-.quote figcaption span{display:block;font-weight:500;color:var(--mute);font-size:14px;line-height:1.4}
-.quote figcaption span:empty{display:none}
-@media(max-width:960px){.quotes{grid-template-columns:minmax(0,1fr)}.quote.big{grid-template-columns:minmax(0,1fr)}}
-footer{background:#fff;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:var(--sh2);transform:translateY(-3px)}
+.card p{color:var(--mute);margin:8px 0 0;font-size:15.5px}
+.sq{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;margin-bottom:20px;background:color-mix(in srgb,var(--k) 15%,#fff)}
+.sq svg{width:25px;height:25px}
+.soft .card,.soft .job,.soft .pj,.soft .more{background:#fff}
+/* quotes */
+.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.q{margin:0;background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:18px;position:relative}
+.q .mk{font:700 64px/0.6 Sora,serif;color:var(--k);height:28px}
+.q blockquote{margin:0;color:var(--ink2);font-size:16px;line-height:1.7}
+.q blockquote p{margin:0 0 12px}
+.q figcaption{margin-top:auto;display:flex;align-items:center;gap:14px;padding-top:18px;border-top:1px solid var(--line)}
+.q .av{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:700 16px Sora,sans-serif;background:color-mix(in srgb,var(--k) 22%,#fff);flex:none}
+.q .nm{font-weight:600;font-size:15.5px;line-height:1.35}
+.q .nm span{display:block;font-weight:400;color:var(--mute);font-size:13.5px}
+.q .nm small{display:inline-block;margin-top:4px;font-size:12.5px;font-weight:600;color:var(--ink2);background:var(--soft);padding:2px 9px;border-radius:6px}
+.q.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 56px;padding:clamp(30px,4vw,52px);background:var(--ink);border-color:var(--ink);color:#fff}
+.q.big blockquote{color:#e6e9f0;font-size:clamp(17px,1.7vw,19.5px);line-height:1.7}
+.q.big figcaption{border:0;margin:0;padding:0;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:16px}
+.q.big .nm{font-size:20px;font-family:Sora,sans-serif}
+.q.big .nm span{color:#aab2c3;font-family:Inter,sans-serif;font-size:15px;margin-top:4px}
+.q.big .nm small{background:#ffffff1a;color:#fff}
+.q.big .av{width:64px;height:64px;font-size:20px;color:var(--ink)}
+.q.big .mk{font-size:96px;height:40px}
+/* resume */
+.res{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px}
+.res dl{margin:22px 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr)}
+.res dt,.res dd{margin:0;padding:14px 0;border-top:1px solid var(--line)}
+.res dt{color:var(--mute);padding-right:28px;font-size:15px}
+.res dd{font-weight:500}
+.res .card h3+p{margin-top:6px}
+.res .card .sub{margin-top:26px}
+/* contact */
+.cta-box{position:relative;overflow:hidden;border-radius:32px;padding:clamp(36px,6vw,72px);background:linear-gradient(135deg,#2f6bff,#2456d6 45%,#13a594);color:#fff;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.cta-box::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff2e 1.2px,transparent 1.2px);background-size:20px 20px;mask-image:linear-gradient(90deg,transparent,#000)}
+.cta-box>*{position:relative}
+.cta-box h2{font-size:clamp(32px,4.2vw,52px)}
+.cta-box p{color:#e2eaff;font-size:18px;margin:16px 0 0;max-width:44ch}
+.cl{display:grid;gap:12px}
+.cl a{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:18px;background:#fff;color:var(--ink);text-decoration:none;transition:transform .2s,box-shadow .2s;min-height:72px}
+.cl a:hover{transform:translateY(-2px);box-shadow:0 14px 30px #0e142233}
+.cl .sq{margin:0;width:44px;height:44px;border-radius:13px;flex:none}
+.cl b{display:block;font-weight:600}
+.cl span{display:block;color:var(--mute);font-size:14px;overflow-wrap:anywhere}
+.cl .ar{margin-left:auto;color:var(--mute);font-size:20px}
+footer{padding:28px max(5vw,18px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-@media(max-width:900px){.grid3,.skg{grid-template-columns:repeat(2,minmax(0,1fr))}.res,.cwrap{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.art{max-width:560px}}
-@media(max-width:600px){
- nav .wrap{gap:2px 16px}nav b{width:100%}
- .grid3,.skg{grid-template-columns:minmax(0,1fr)}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+/* motion */
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes ping{0%{box-shadow:0 0 0 0 #14b8a666}80%,100%{box-shadow:0 0 0 9px #14b8a600}}
+.in1,.in2,.in3,.in4,.in5{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.in2{animation-delay:.08s}.in3{animation-delay:.16s}.in4{animation-delay:.24s}.in5{animation-delay:.32s}
+@media(max-width:1020px){
+ .links{display:none}
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .stage{max-width:500px}
+ .exp{grid-template-columns:minmax(0,1fr)}.exp .side{position:static}
+ .work,.grid3,.qs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pj.feat{grid-column:1/-1}
+ .q.big{grid-template-columns:minmax(0,1fr)}
+ .q:last-child:nth-child(even){grid-column:1/-1}
+ .res,.cta-box{grid-template-columns:minmax(0,1fr)}
  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
- .stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}
- .tl>li{grid-template-columns:minmax(0,1fr);padding-left:32px}.when{padding-top:0}
- .tl>li::before{top:4px}
- .track{height:44px}.seg span{display:none}
+ .legend{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sh{grid-template-columns:minmax(0,1fr)}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn{transition:none}.card:hover,.btn:hover{transform:none}.float{animation:none!important}}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.float{animation:bob 6s ease-in-out infinite}
+@media(max-width:640px){
+ body{font-size:16px}
+ nav .wrap{gap:12px}
+ .work,.grid3,.qs,.legend{grid-template-columns:minmax(0,1fr)}
+ .pj.feat{flex-direction:column}.pj.feat .cover{width:auto;height:168px}
+ .pj.feat .cover .ap{right:auto;left:24px;top:auto;bottom:-1px;transform:none;border-radius:24px 24px 0 0}
+ .pj.feat .in{padding:18px 24px 26px}.pj.feat h3{font-size:22px}
+ .more{grid-template-columns:minmax(0,1fr)}
+ .q:last-child:nth-child(even){grid-column:auto}
+ .job{grid-template-columns:minmax(0,1fr);padding:22px}
+ .mono{grid-row:auto;margin-bottom:10px;width:46px;height:46px}
+ .fl{padding:10px 12px;border-radius:14px;font-size:12.5px;gap:10px}
+ .fl strong{font-size:20px}
+ .fl .ic{width:34px;height:34px;border-radius:10px}
+ .f2 .chips span{font-size:12px}
+ .track{height:48px;gap:3px}.seg{border-radius:8px}
+ .stat{padding:20px 18px}
+ .res dl{grid-template-columns:minmax(0,1fr)}.res dt{padding-bottom:0;border-top:1px solid var(--line)}.res dd{border-top:0;padding-top:2px}
+ .cta-box{border-radius:24px;padding:32px 20px}
+ .cl a{padding:14px 16px;gap:12px}.cl .ar{display:none}.cl span{font-size:13.5px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <nav aria-label="Main"><div class="wrap">
- <b><i>VM</i>Vinayak Mishra</b>
- <a href="#experience">Experience</a><a href="#work">Work</a><a href="#stack">Stack</a><a href="#services">Services</a><a href="#resume">Resume</a><a href="#kind-words">Testimonials</a><a href="#contact">Contact</a>
+ <a class="logo" href="#top"><i>VM</i>Vinayak Mishra</a>
+ <div class="links"><a href="#experience">Experience</a><a href="#work">Work</a><a href="#stack">Stack</a><a href="#services">Services</a><a href="#testimonials">Testimonials</a><a href="#resume">Resume</a></div>
+ <a class="btn sm p" href="#contact">Get in touch</a>
 </div></nav>
 
-<header class="band hero" id="top"><div class="wrap">
- <div class="top">
+<header class="band hero" id="top">
+ <div class="blob b1"></div><div class="blob b2"></div>
+ <div class="wrap">
   <div>
-   <span class="badge"><i></i>Open to leadership roles and consulting</span>
-   <h1>Vinayak Dutt Mishra</h1>
-   <p class="role">Frontend Engineering Manager · React Native lead</p>
-   <p class="intro">14+ years building and shipping mobile and web products end to end, from architecture to release and production support. Today I lead frontend delivery for Bima Sugam, a government insurance platform.</p>
-   <div class="btns"><a class="btn p" href="#contact">Get in touch</a><a class="btn" href="#work">See my work</a></div>
+   <div class="pill in1"><b></b>Frontend Engineering Manager at Protean eGov</div>
+   <h1 class="in2">Vinayak Dutt Mishra</h1>
+   <p class="lead in3">I build and ship <em>React Native and web products</em>, and lead the teams that make them.</p>
+   <p class="intro in3">14+ years taking apps from architecture to store release and production support. Today I lead frontend delivery for Bima Sugam, a government insurance platform, with 5 developers and 2 vendor teams.</p>
+   <div class="cta in4"><a class="btn p" href="#work">See my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="https://www.linkedin.com/in/vinayak-mishra-dev/" target="_blank" rel="noopener">LinkedIn profile</a></div>
+   <div class="cos in5">Where I've worked<div id="cos"></div></div>
   </div>
-  <div class="art" aria-hidden="true">
-  <svg viewBox="0 0 520 400">
-   <defs>
-    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fafbfc"/></linearGradient>
-    <linearGradient id="ph" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#18b7a0"/></linearGradient>
-   </defs>
-   <!-- browser dashboard -->
-   <rect x="20" y="30" width="400" height="270" rx="16" fill="url(#scr)" stroke="#dfe3ea"/>
-   <rect x="20" y="30" width="400" height="34" rx="16" fill="#eef0f4"/><rect x="20" y="50" width="400" height="14" fill="#eef0f4"/>
-   <circle cx="42" cy="47" r="5" fill="#ff6b5a"/><circle cx="60" cy="47" r="5" fill="#ffb938"/><circle cx="78" cy="47" r="5" fill="#18b7a0"/>
-   <rect x="110" y="40" width="200" height="14" rx="7" fill="#fff"/>
-   <rect x="36" y="80" width="80" height="204" rx="10" fill="#f3f5f8"/>
-   <g fill="#d7dce5"><rect x="48" y="96" width="56" height="8" rx="4"/><rect x="48" y="116" width="44" height="8" rx="4"/><rect x="48" y="136" width="50" height="8" rx="4"/><rect x="48" y="156" width="38" height="8" rx="4"/></g>
-   <rect x="48" y="96" width="56" height="8" rx="4" fill="#2f6bff"/>
-   <rect x="130" y="80" width="130" height="60" rx="10" fill="#f3f5f8"/><rect x="142" y="94" width="50" height="7" rx="3.5" fill="#d7dce5"/><rect x="142" y="110" width="70" height="16" rx="5" fill="#ffb938"/>
-   <rect x="272" y="80" width="132" height="60" rx="10" fill="#f3f5f8"/><rect x="284" y="94" width="50" height="7" rx="3.5" fill="#d7dce5"/><rect x="284" y="110" width="58" height="16" rx="5" fill="#18b7a0"/>
-   <rect x="130" y="152" width="274" height="132" rx="10" fill="#f3f5f8"/>
-   <g id="bars"></g>
-   <!-- phone -->
-   <g class="float">
-    <rect x="330" y="90" width="160" height="300" rx="28" fill="#1f2937" stroke="#1f2937" stroke-width="2" fill-opacity="1"/>
-    <rect x="340" y="100" width="140" height="280" rx="20" fill="#f4f7fc"/>
-    <rect x="390" y="106" width="40" height="8" rx="4" fill="#0a1430"/>
-    <rect x="340" y="100" width="140" height="86" rx="20" fill="url(#ph)"/><rect x="340" y="160" width="140" height="26" fill="url(#ph)"/>
-    <rect x="354" y="128" width="70" height="9" rx="4.5" fill="#ffffffcc"/><rect x="354" y="144" width="96" height="14" rx="5" fill="#fff"/>
-    <g id="rows"></g>
-    <rect x="352" y="346" width="116" height="24" rx="12" fill="#2f6bff"/><rect x="384" y="355" width="52" height="6" rx="3" fill="#fff"/>
-   </g>
-   <!-- chips -->
-   <g font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="13">
-    <rect x="0" y="322" width="128" height="34" rx="17" fill="#ffb938"/><text x="64" y="344" text-anchor="middle" fill="#0a1430">React Native</text>
-    <rect x="150" y="330" width="96" height="34" rx="17" fill="#ff6b5a"/><text x="198" y="352" text-anchor="middle" fill="#0a1430">Next.js</text>
-    <rect x="230" y="0" width="108" height="34" rx="17" fill="#18b7a0"/><text x="284" y="22" text-anchor="middle" fill="#0a1430">15+ apps</text>
-   </g>
-  </svg>
+  <div class="stage in3" aria-hidden="true">
+   <svg viewBox="0 0 300 520">
+    <defs>
+     <linearGradient id="hd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+     <clipPath id="sc"><rect x="14" y="14" width="272" height="492" rx="38"/></clipPath>
+    </defs>
+    <rect x="0" y="0" width="300" height="520" rx="50" fill="#0e1422"/>
+    <rect x="4" y="4" width="292" height="512" rx="47" fill="none" stroke="#3a4256" stroke-width="2"/>
+    <g clip-path="url(#sc)">
+     <rect x="14" y="14" width="272" height="492" fill="#f6f7f9"/>
+     <rect x="14" y="14" width="272" height="196" fill="url(#hd)"/>
+     <circle cx="250" cy="40" r="90" fill="#ffffff14"/><circle cx="40" cy="200" r="60" fill="#ffffff10"/>
+     <rect x="120" y="24" width="60" height="18" rx="9" fill="#0e1422"/>
+     <rect x="34" y="66" width="34" height="34" rx="11" fill="#ffffff33"/><rect x="44" y="76" width="14" height="14" rx="4" fill="#fff"/>
+     <circle cx="252" cy="83" r="17" fill="#ffffff33"/>
+     <rect x="34" y="118" width="90" height="9" rx="4.5" fill="#ffffffb3"/>
+     <rect x="34" y="136" width="170" height="20" rx="7" fill="#fff"/>
+     <rect x="34" y="168" width="232" height="70" rx="18" fill="#fff"/>
+     <rect x="50" y="184" width="70" height="8" rx="4" fill="#c9cfdb"/><rect x="50" y="200" width="110" height="18" rx="6" fill="#0e1422"/>
+     <rect x="200" y="186" width="50" height="34" rx="12" fill="#2f6bff"/><path d="M216 203h18m-6-6 6 6-6 6" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+     <g id="ph-rows"></g>
+     <rect x="14" y="452" width="272" height="54" fill="#fff"/><rect x="14" y="452" width="272" height="1" fill="#e7e9ee"/>
+     <g fill="#c9cfdb"><rect x="50" y="470" width="20" height="20" rx="6" fill="#2f6bff"/><rect x="115" y="470" width="20" height="20" rx="6"/><rect x="165" y="470" width="20" height="20" rx="6"/><rect x="230" y="470" width="20" height="20" rx="6"/></g>
+    </g>
+   </svg>
+   <div class="fl f1"><span class="ic" style="background:#2f6bff1a"><svg viewBox="0 0 24 24" fill="none" stroke="#2f6bff" stroke-width="2" stroke-linecap="round"><path d="M12 7v5l3 2"/><circle cx="12" cy="12" r="9"/></svg></span><div><strong>14+ yrs</strong>building mobile<br>and web products</div></div>
+   <div class="fl f2"><div class="chips"><span style="--c:#2f6bff">React Native</span><span style="--c:#14b8a6">Next.js</span><span style="--c:#ff6b5a">TypeScript</span><span style="--c:#f8b425">Kotlin</span></div></div>
+   <div class="fl f3"><span class="ic" style="background:#f8b42526"><svg viewBox="0 0 24 24" fill="none" stroke="#c98a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></span><div><strong>15+ apps</strong>on Play Store<br>and App Store</div></div>
   </div>
  </div>
- <div class="career" aria-label="Career timeline">
-  <div class="cap"><span>Career, drawn to scale</span><span id="yrs"></span></div>
-  <div class="track" id="track"></div>
-  <div class="axis" id="axis" aria-hidden="true"></div>
- </div>
-</div></header>
-<div class="statw"><div class="stats" id="stats"></div></div>
+</header>
 
-<section class="band" id="experience"><div class="wrap">
- <h2>Experience</h2>
- <p class="lede">From setting up a company's Android practice in 2012 to leading frontend delivery on a national insurance platform.</p>
- <ol class="tl" id="tl"></ol>
+<section class="band" aria-label="Career at a glance"><div class="wrap career">
+ <div class="sh" style="margin-bottom:6px"><h2>Career at a glance</h2><p>Six companies since 2012, drawn to scale. From building a company's first Android team to leading frontend on a national platform.</p></div>
+ <div class="track" id="track"></div>
+ <div class="axis" id="axis" aria-hidden="true"></div>
+ <div class="legend" id="legend"></div>
+ <div class="stats" id="stats"></div>
 </div></section>
 
-<section class="band alt" id="work"><div class="wrap">
- <h2>Selected work</h2>
- <p class="lede">15+ apps shipped across insurance, news, eCommerce, real-time chat, events, health and enterprise CRM.</p>
- <div class="grid3" id="pj"></div>
+<section class="band soft" id="experience"><div class="wrap exp">
+ <div class="side"><h2>Experience</h2><p>Hands-on engineering for a decade, now leading delivery, people and vendors without losing touch with the code.</p><a class="btn" style="margin-top:12px" href="#resume">Resume summary</a></div>
+ <div class="jobs" id="jobs"></div>
 </div></section>
 
-<section class="band" id="stack"><div class="wrap">
- <h2>Tech stack</h2>
- <p class="lede">React Native at the core, backed by native Android and modern React web development.</p>
- <div class="skg" id="sk"></div>
+<section class="band" id="work"><div class="wrap">
+ <div class="sh"><h2>Selected work</h2><p>15+ apps shipped across insurance, news, eCommerce, real-time chat, events, health and enterprise CRM.</p></div>
+ <div class="work" id="pj"></div>
 </div></section>
 
-<section class="band alt" id="services"><div class="wrap">
- <h2>Services</h2>
- <p class="lede">Available for consulting and contract work alongside full-time leadership roles.</p>
+<section class="band soft" id="stack"><div class="wrap">
+ <div class="sh"><h2>Tech stack</h2><p>React Native at the core, backed by native Android and modern React web development.</p></div>
+ <div class="grid3" id="sk"></div>
+</div></section>
+
+<section class="band" id="services"><div class="wrap">
+ <div class="sh"><h2>How I can help</h2><p>Available for consulting and contract work alongside full-time leadership roles.</p></div>
  <div class="grid3" id="sv"></div>
 </div></section>
 
-<section class="band" id="resume"><div class="wrap res">
- <div>
-  <h2>Resume</h2>
-  <p class="lede" style="margin-bottom:20px">The short version. Email me for the full PDF.</p>
-  <dl id="rs"></dl>
- </div>
- <div class="card" style="--k:var(--teal)">
-  <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div>
-  <h3>Education</h3>
-  <p id="ed"></p>
-  <h3 style="margin-top:18px">Core competencies</h3>
-  <p id="ce"></p>
+<section class="band soft" id="testimonials"><div class="wrap">
+ <div class="sh"><h2>What colleagues say</h2><p>Recommendations from my manager, my team and colleagues, from LinkedIn.</p></div>
+ <div class="qs" id="qs"></div>
+</div></section>
+
+<section class="band" id="resume"><div class="wrap">
+ <div class="sh"><h2>Resume</h2><p>The short version. Email me and I'll send the full PDF.</p></div>
+ <div class="res">
+  <div class="card"><h3>At a glance</h3><dl id="rs"></dl></div>
+  <div class="card">
+   <div class="sq" style="--k:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="#0f9483" stroke-width="2" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></div>
+   <h3>Education</h3><p id="ed"></p>
+   <h3 class="sub">Core competencies</h3><div class="tags" id="ce"></div>
+  </div>
  </div>
 </div></section>
 
-<section class="band alt" id="kind-words"><div class="wrap">
- <h2>What colleagues say</h2>
- <p class="lede">Recommendations from my manager, my team and colleagues, from LinkedIn.</p>
- <div class="quotes">
-  <figure class="quote big" style="--k:var(--blue)">
-   <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
-   <div><blockquote><p>I had the privilege of working closely with Vinayak Mishra for several years, during which he consistently demonstrated exceptional dedication and professionalism. As a senior developer, Vinayak exhibits remarkable technical expertise, a strong work ethic, and a commitment to delivering high-quality software solutions. His ability to analyse complex problems, architect scalable applications, and mentor junior team members has been invaluable to our projects and organisational growth.</p><p>Vinayak is not only proficient in his technical skills but also excels in collaborating across teams, ensuring smooth communication and timely delivery of critical tasks. His proactive approach to learning and adapting to new technologies keeps him at the forefront of industry trends, making him a significant asset to any development team.</p></blockquote>
-   <figcaption><i>RY</i><div>Ravinder Kumar Yadav<span>Senior DevOps Engineer, AI and Cloud Platform Architect</span><span>Managed Vinayak directly</span></div></figcaption></div>
-  </figure>
-  <figure class="quote" style="--k:var(--amber)">
-   <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
-   <div><blockquote><p>Vinayak is an exceptional developer skilled in React Native (both Android &amp; iOS) and Next.js. He consistently delivers clean, efficient, and scalable solutions while maintaining a strong focus on user experience. His professionalism, problem-solving ability, and collaborative attitude make him a valuable asset to any team. Highly recommended!</p></blockquote>
-   <figcaption><i>SC</i><div>Shubham Chaurasia<span>Performance Marketing Manager, RP-Sanjiv Goenka Group media (Hook, MensXP, iDiva, Editorji)</span><span>Worked with Vinayak on the same team</span></div></figcaption></div>
-  </figure>
-  <figure class="quote" style="--k:var(--teal)">
-   <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
-   <div><blockquote><p>I’ve had a great experience working with Vinayak Mishra as my Tech Lead. He is highly knowledgeable, always helpful, and maintains a calm and composed approach in every situation. His guidance and support have helped me learn a lot professionally.</p></blockquote>
-   <figcaption><i>RK</i><div>Radha Kulkarni<span>Software Developer, back-end Java</span><span>Reported to Vinayak directly</span></div></figcaption></div>
-  </figure>
-  <figure class="quote" style="--k:var(--coral)">
-   <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H8zm18 0c0-9 4-16 12-20l2 4c-4 2-6 6-6 9h6v11H26z" fill="var(--k)"/></svg>
-   <div><blockquote><p>I had the opportunity to work with Vinayak and it was a great experience. He is someone you can always rely on when things get challenging. He has strong frontend expertise and pays attention to quality.</p><p>What I appreciated most was his calm approach to solving problems and ability to guide the team in the right direction. Wishing him continued success ahead!</p></blockquote>
-   <figcaption><i>KS</i><div>Kajal Shah<span>Senior Software Engineer, React.js and TypeScript</span><span>Reported to Vinayak directly</span></div></figcaption></div>
-  </figure>
+<section class="band" id="contact" style="padding-top:0"><div class="wrap">
+ <div class="cta-box">
+  <div><h2>Let's build something great together</h2><p>Have an app to build, a frontend team that needs a lead, or a product that needs to ship? I'd be glad to hear about it.</p></div>
+  <div class="cl">
+   <a href="mailto:vinayak.d.mishra@gmail.com"><span class="sq" style="--k:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="#2f6bff" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></span><div><b>Email</b><span>vinayak.d.mishra@gmail.com</span></div><span class="ar">→</span></a>
+   <a href="https://www.linkedin.com/in/vinayak-mishra-dev/" target="_blank" rel="noopener"><span class="sq" style="--k:var(--teal)"><svg viewBox="0 0 24 24" fill="#0f9483"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3zM9 9h2.9v1.7c.5-.9 1.7-1.9 3.6-1.9 3 0 3.5 2 3.5 4.5V21h-3v-6.6c0-1.6 0-3.1-1.9-3.1s-2.1 1.4-2.1 3V21H9z"/></svg></span><div><b>LinkedIn</b><span>in/vinayak-mishra-dev</span></div><span class="ar">→</span></a>
+  </div>
  </div>
 </div></section>
 
-<section class="band contact" id="contact"><div class="wrap cwrap">
- <div>
-  <h2>Let's build something great</h2>
-  <p class="lede">Have an app to build, a frontend team that needs a lead, or a product that needs to ship? I'd be glad to hear about it.</p>
- </div>
- <div class="links">
-  <a href="mailto:vinayak.d.mishra@gmail.com">Email <span>vinayak.d.mishra@gmail.com</span></a>
-  <a href="https://www.linkedin.com/in/vinayak-mishra-dev/" target="_blank" rel="noopener">LinkedIn <span>in/vinayak-mishra-dev</span></a>
- </div>
-</div></section>
-
-<footer class="band" style="padding-block:24px"><div class="wrap"><span>© 2026 Vinayak Dutt Mishra</span><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap"><span>© 2026 Vinayak Dutt Mishra</span><a href="#top">Back to top ↑</a></div></footer>
 
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const C=['var(--blue)','var(--teal)','var(--coral)','var(--amber)','#8fb0ff','#7fe0cf'];
-
 /* ---- Content: from Vinayak's resume ---- */
 const stats=[['14+','Years building mobile and web products'],['15+','Apps shipped to Play Store and App Store'],['6','Companies'],['7','Developers and vendors led today']];
 const jobs=[
@@ -329,40 +390,62 @@ const projects=[
 const resume=[['Current role','Manager, Protean eGov Technologies'],['Experience','14+ years, since 2012'],['Focus','React Native, React.js and Next.js'],['Leadership','Leads 5 developers and 2 vendors'],['Domains','Insurance, news, eCommerce, real-time chat, events, health, enterprise CRM']];
 const edu='MCA, Indira Gandhi National Open University, 2015. BA, Allahabad University, 2009.';
 const comps='Mobile architecture and system design, frontend architecture, team leadership and mentoring, vendor and stakeholder management, performance optimisation, technical delivery, code quality and review, Agile release management.';
+const quotes=[
+ {n:'Ravinder Kumar Yadav',r:'Senior DevOps Engineer, AI and Cloud Platform Architect',rel:'Managed Vinayak directly',k:'blue',big:true,t:['I had the privilege of working closely with Vinayak Mishra for several years, during which he consistently demonstrated exceptional dedication and professionalism. As a senior developer, Vinayak exhibits remarkable technical expertise, a strong work ethic, and a commitment to delivering high-quality software solutions. His ability to analyse complex problems, architect scalable applications, and mentor junior team members has been invaluable to our projects and organisational growth.','Vinayak is not only proficient in his technical skills but also excels in collaborating across teams, ensuring smooth communication and timely delivery of critical tasks. His proactive approach to learning and adapting to new technologies keeps him at the forefront of industry trends, making him a significant asset to any development team.']},
+ {n:'Shubham Chaurasia',r:'Performance Marketing Manager, RP-Sanjiv Goenka Group media',rel:'Worked with Vinayak on the same team',k:'amber',t:['Vinayak is an exceptional developer skilled in React Native (both Android & iOS) and Next.js. He consistently delivers clean, efficient, and scalable solutions while maintaining a strong focus on user experience. His professionalism, problem-solving ability, and collaborative attitude make him a valuable asset to any team. Highly recommended!']},
+ {n:'Radha Kulkarni',r:'Software Developer, back-end Java',rel:'Reported to Vinayak directly',k:'teal',t:['I’ve had a great experience working with Vinayak Mishra as my Tech Lead. He is highly knowledgeable, always helpful, and maintains a calm and composed approach in every situation. His guidance and support have helped me learn a lot professionally.']},
+ {n:'Kajal Shah',r:'Senior Software Engineer, React.js and TypeScript',rel:'Reported to Vinayak directly',k:'coral',t:['I had the opportunity to work with Vinayak and it was a great experience. He is someone you can always rely on when things get challenging. He has strong frontend expertise and pays attention to quality.','What I appreciated most was his calm approach to solving problems and ability to guide the team in the right direction. Wishing him continued success ahead!']}
+];
 /* ---- end content ---- */
 
 const $=id=>document.getElementById(id);
-/* hero art details */
-const hb=[48,72,60,96,84,110,92];$('bars').innerHTML=hb.map((h,i)=>`<rect x="${146+i*36}" y="${270-h}" width="22" height="${h}" rx="5" fill="${i===5?'#2f6bff':'#c9d6f5'}"/>`).join('');
-$('rows').innerHTML=[0,1,2].map(i=>`<rect x="352" y="${198+i*46}" width="116" height="38" rx="10" fill="#fff" stroke="#e2e8f3"/><circle cx="370" cy="${217+i*46}" r="10" fill="${['#ff6b5a','#ffb938','#18b7a0'][i]}"/><rect x="388" y="${210+i*46}" width="60" height="6" rx="3" fill="#0a1430"/><rect x="388" y="${221+i*46}" width="40" height="5" rx="2.5" fill="#b8c2d8"/>`).join('');
+const KC={blue:'#2f6bff',teal:'#14b8a6',coral:'#ff6b5a',amber:'#f8b425'};
+const C=['#2f6bff','#14b8a6','#ff6b5a','#f8b425','#8fb0ff','#7fe0cf'];
+const short=c=>c.replace(/ (Technologies|Computer System|India|eGov Technologies)$/,'').replace('Protean eGov','Protean');
+const ini=t=>t.replace(/[^A-Za-z ]/g,' ').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+
+/* phone rows */
+$('ph-rows').innerHTML=[0,1,2,3].map(i=>{const y=254+i*48;return `<rect x="34" y="${y}" width="232" height="40" rx="12" fill="#fff"/><rect x="44" y="${y+8}" width="24" height="24" rx="8" fill="${C[i]}" opacity=".9"/><rect x="78" y="${y+10}" width="${[96,70,110,84][i]}" height="7" rx="3.5" fill="#0e1422"/><rect x="78" y="${y+23}" width="${[60,88,52,74][i]}" height="6" rx="3" fill="#c9cfdb"/><rect x="236" y="${y+15}" width="18" height="10" rx="5" fill="#e7e9ee"/>`}).join('');
+$('cos').innerHTML=jobs.map(j=>`<span>${esc(short(j.co))}</span>`).join('');
+
 /* career band */
 const M={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};
 const now=new Date(),nowV=now.getFullYear()+now.getMonth()/12;
 const pv=t=>{const m=/(\w{3}) (\d{4})/.exec(t);return m?+m[2]+M[m[1]]/12:nowV};
-const span=jobs.map((j,i)=>{const [a,b]=j.when.split(' to ');return {co:j.co,a:pv(a),b:b==='now'?nowV:pv(b),k:C[i%C.length]}}).sort((x,y)=>x.a-y.a);
-const t0=span[0].a,t1=nowV,T=t1-t0;
-$('track').innerHTML=span.map(s=>`<div class="seg" style="flex:0 0 calc(${((s.b-s.a)/T*100).toFixed(2)}% - 4px);background:${s.k}" title="${esc(s.co)}"><span>${esc(s.co.split(' ')[0])}</span></div>`).join('');
-$('yrs').textContent=Math.floor(T)+'+ years';
-const ticks=[];for(let y=Math.ceil(t0);y<=t1;y+=2)ticks.push(y);
+const span=jobs.map((j,i)=>{const [a,b]=j.when.split(' to ');return {co:j.co,when:j.when,a:pv(a),b:b==='now'?nowV:pv(b),k:C[i%C.length]}}).sort((x,y)=>x.a-y.a);
+const t0=span[0].a,T=nowV-t0;
+const yrs=d=>{const m=Math.round(d*12);return m<12?m+' mo':(Math.round(m/6)/2)+' yrs'};
+$('track').innerHTML=span.map(s=>`<div class="seg" style="--k:${s.k};flex:0 0 calc(${((s.b-s.a)/T*100).toFixed(2)}% - 5px)" title="${esc(s.co)}, ${esc(s.when)}"></div>`).join('');
+const ticks=[];for(let y=Math.ceil(t0);y<=nowV;y+=2)ticks.push(y);
 $('axis').innerHTML=ticks.map(y=>`<span style="left:${((y-t0)/T*100).toFixed(2)}%">${y}</span>`).join('');
-/* sections */
-$('stats').innerHTML=stats.map(s=>`<div><strong>${esc(s[0])}</strong><span>${esc(s[1])}</span></div>`).join('');
-$('tl').innerHTML=jobs.map((j,i)=>`<li style="--k:${C[i%C.length]}"><div class="when">${esc(j.when.replace(' to ',' – ').replace('now','Present'))}</div><div class="box"><h3>${esc(j.title)}</h3><div class="co">${esc(j.co)}</div><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="tags">${j.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div></li>`).join('');
-$('sk').innerHTML=stack.map((g,i)=>`<div class="card" style="--k:${C[i%4]}"><h3>${esc(g.g)}</h3><div class="tags">${g.items.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>`).join('');
-const ic={
- phone:'<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',
- web:'<rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="M2 9h20"/>',
- api:'<circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 11l6-4M9 13l6 4"/>',
- ui:'<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/>',
- fix:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
- talk:'<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5 2 5 5"/>'
-};
-$('sv').innerHTML=services.map((s,i)=>{const k=C[i%4];return `<div class="card" style="--k:${k}"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="${k}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic[s[2]]}</svg></div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`}).join('');
-const mono=t=>t.replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+$('legend').innerHTML=span.slice().reverse().map(s=>`<div style="--k:${s.k}"><i></i><b>${esc(short(s.co))}</b><span>${s.when.slice(-3)==='now'?s.when.slice(4,8)+' – now':s.when.slice(4,8)+' – '+s.when.slice(-4)} · ${yrs(s.b-s.a)}</span></div>`).join('');
+$('stats').innerHTML=stats.map(s=>`<div class="stat"><strong>${esc(s[0]).replace('+','<em>+</em>')}</strong><span>${esc(s[1])}</span></div>`).join('');
+
+/* experience */
+$('jobs').innerHTML=jobs.map((j,i)=>`<article class="job" style="--k:${C[i%C.length]}"><div class="mono">${esc(ini(j.co))}</div><div class="meta"><h3>${esc(j.title)}${j.when.endsWith('now')?'<span class="now">Current</span>':''}</h3><span class="when">${esc(j.when.replace(' to ',' – ').replace('now','Present'))}</span></div><div class="co">${esc(j.co)}</div><div><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="tags">${j.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div></article>`).join('');
+
+/* work */
 const plat=p=>p.tags.some(t=>/Native|Android|Ionic/.test(t))?(p.tags.some(t=>/React\.js|Next/.test(t))?'Mobile + Web':'Mobile'):'Web';
-$('pj').innerHTML=projects.map((p,i)=>`<div class="card pj" style="--k:${C[i%C.length]}"><div class="hd"><span class="mono">${esc(mono(p.t))}</span><span class="plat">${plat(p)}</span></div><div class="in"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>${p.links.length?`<div class="pl">${p.links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div>`:''}</div></div>`).join('');
+const main=projects.filter(p=>p.links.length),rest=projects.filter(p=>!p.links.length);
+$('pj').innerHTML=main.map((p,i)=>`<article class="pj${i===0?' feat':''}" style="--k:${C[i%C.length]}"><div class="cover"><span class="plat">${plat(p)}</span><span class="ap"><b>${esc(ini(p.t))}</b></span></div><div class="in"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div><div class="pl">${p.links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div></div></article>`).join('')
+ +rest.map(p=>`<div class="more"><h3>${esc(p.t)}</h3><div class="tags">${p.d.replace(/\.$/,'').replace(' and ',', ').split(', ').map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>`).join('');
+
+/* stack */
+const si={Mobile:'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/>',Web:'<rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M2.5 9h19"/>',Languages:'<path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/>',Data:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>','Analytics and messaging':'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>','Tools and delivery':'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>'};
+const dk=k=>`color-mix(in srgb,${k} 80%,#000)`;
+$('sk').innerHTML=stack.map((g,i)=>{const k=C[i%4];return `<div class="card" style="--k:${k}"><div class="sq"><svg viewBox="0 0 24 24" fill="none" stroke="${dk(k)}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${si[g.g]||''}</svg></div><h3>${esc(g.g)}</h3><div class="tags">${g.items.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>`}).join('');
+
+/* services */
+const ic={phone:si.Mobile,web:si.Web,api:'<circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 11l6-4M9 13l6 4"/>',ui:'<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/>',fix:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',talk:'<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5 2 5 5"/>'};
+$('sv').innerHTML=services.map((s,i)=>{const k=C[i%4];return `<div class="card" style="--k:${k}"><div class="sq"><svg viewBox="0 0 24 24" fill="none" stroke="${dk(k)}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic[s[2]]}</svg></div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`}).join('');
+
+/* quotes */
+$('qs').innerHTML=quotes.map(q=>`<figure class="q${q.big?' big':''}" style="--k:${KC[q.k]}"><div><div class="mk">“</div><blockquote>${q.t.map(p=>`<p>${esc(p)}</p>`).join('')}</blockquote></div><figcaption><span class="av">${esc(ini(q.n))}</span><div class="nm">${esc(q.n)}<span>${esc(q.r)}</span><small>${esc(q.rel)}</small></div></figcaption></figure>`).join('');
+
+/* resume */
 $('rs').innerHTML=resume.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');
-$('ed').textContent=edu;$('ce').textContent=comps;
+$('ed').textContent=edu;
+$('ce').innerHTML=comps.replace(/\.$/,'').split(', ').map(t=>`<span class="tag">${esc(t.charAt(0).toUpperCase()+t.slice(1))}</span>`).join('');
 }
 </script>
 </body>
