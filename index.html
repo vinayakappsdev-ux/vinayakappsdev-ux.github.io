@@ -166,6 +166,14 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #2f6bff66;outline-offset:3p
 .sq{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;margin-bottom:20px;background:color-mix(in srgb,var(--k) 15%,#fff)}
 .sq svg{width:25px;height:25px}
 .soft .card,.soft .job,.soft .pj,.soft .more{background:#fff}
+.how{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
+.how::before{content:"";position:absolute;left:12%;right:12%;top:36px;height:2px;background:repeating-linear-gradient(90deg,#cfd4dd 0 8px,transparent 8px 14px)}
+.how li{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:box-shadow .25s,transform .25s}
+.how li:hover{box-shadow:var(--sh2);transform:translateY(-3px)}
+.how .sq{position:relative;box-shadow:0 0 0 8px var(--soft)}
+.how h3{margin-bottom:6px}
+.how p{color:var(--mute);font-size:15.5px;margin:0}
+.how small{display:block;margin-top:14px;font-size:13px;font-weight:600;color:var(--ink2)}
 /* quotes */
 .qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .q{margin:0;background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:18px;position:relative}
@@ -220,7 +228,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
  .hero .wrap{grid-template-columns:minmax(0,1fr)}
  .stage{max-width:500px}
  .exp{grid-template-columns:minmax(0,1fr)}.exp .side{position:static}
- .work,.grid3,.qs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .work,.grid3,.qs,.how{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .how::before{display:none}
  .pj.feat{grid-column:1/-1}
  .q.big{grid-template-columns:minmax(0,1fr)}
  .q:last-child:nth-child(even){grid-column:1/-1}
@@ -232,7 +241,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 @media(max-width:640px){
  body{font-size:16px}
  nav .wrap{gap:12px}
- .work,.grid3,.qs,.legend{grid-template-columns:minmax(0,1fr)}
+ .work,.grid3,.qs,.legend,.how{grid-template-columns:minmax(0,1fr)}
  .pj.feat{flex-direction:column}.pj.feat .cover{width:auto;height:168px}
  .pj.feat.has-img .cover{height:200px;padding:12px 12px 0}
  .pj.feat .cover .ap{right:auto;left:24px;top:auto;bottom:-1px;transform:none;border-radius:24px 24px 0 0}
@@ -332,13 +341,18 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
  <div class="grid3" id="sv"></div>
 </div></section>
 
-<section class="band soft" id="testimonials"><div class="wrap">
+<section class="band soft" id="how"><div class="wrap">
+ <div class="sh"><h2>How I work</h2><p>The same four habits whether I'm writing the code or leading the team that does.</p></div>
+ <ol class="how" id="how-steps"></ol>
+</div></section>
+
+<section class="band" id="testimonials"><div class="wrap">
  <div class="sh"><h2>What colleagues say</h2><p>Recommendations from my manager, my team and colleagues, from LinkedIn.</p></div>
  <div class="qs" id="qs"></div>
 </div></section>
 
-<section class="band" id="resume"><div class="wrap">
- <div class="sh"><h2>Resume</h2><p>The short version. Email me and I'll send the full PDF.</p></div>
+<section class="band soft" id="resume"><div class="wrap">
+ <div class="sh"><div><h2>Resume</h2></div><div><p>The short version is below. The full resume is one click away.</p><a class="btn p" style="margin-top:18px" href="https://vinayakappsdev-ux.github.io/resume/Vinayak-Dutt-Mishra-Resume.pdf" target="_blank" rel="noopener" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download resume (PDF)</a></div></div>
  <div class="res">
   <div class="card"><h3>At a glance</h3><dl id="rs"></dl></div>
   <div class="card">
@@ -349,7 +363,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
  </div>
 </div></section>
 
-<section class="band" id="contact" style="padding-top:0"><div class="wrap">
+<section class="band" id="contact"><div class="wrap">
  <div class="cta-box">
   <div><h2>Let's build something great together</h2><p>Have an app to build, a frontend team that needs a lead, or a product that needs to ship? I'd be glad to hear about it.</p></div>
   <div class="cl">
@@ -409,6 +423,12 @@ const quotes=[
  {n:'Radha Kulkarni',r:'Software Developer, back-end Java',rel:'Reported to Vinayak directly',k:'teal',t:['I’ve had a great experience working with Vinayak Mishra as my Tech Lead. He is highly knowledgeable, always helpful, and maintains a calm and composed approach in every situation. His guidance and support have helped me learn a lot professionally.']},
  {n:'Kajal Shah',r:'Senior Software Engineer, React.js and TypeScript',rel:'Reported to Vinayak directly',k:'coral',t:['I had the opportunity to work with Vinayak and it was a great experience. He is someone you can always rely on when things get challenging. He has strong frontend expertise and pays attention to quality.','What I appreciated most was his calm approach to solving problems and ability to guide the team in the right direction. Wishing him continued success ahead!']}
 ];
+const how=[
+ {i:'plan',t:'Understand and plan',d:'Start from the business need. Gather requirements with stakeholders, break the work down and give estimates people can plan around.',e:'Requirements, estimation, scope'},
+ {i:'build',t:'Architect and build',d:'Set the app and portal architecture early, work closely with UI/UX designers, and keep one consistent experience across mobile and web.',e:'React Native, React.js, Next.js'},
+ {i:'review',t:'Review and test',d:'Code review and testing are part of every change, for in-house developers and vendor teams alike, so release quality stays consistent.',e:'Code quality, mentoring'},
+ {i:'ship',t:'Ship and support',d:'Release to production on time, report progress clearly, raise risks early, and stay with the product after launch.',e:'Releases, reporting, post-launch'}
+];
 /* ---- end content ---- */
 
 const $=id=>document.getElementById(id);
@@ -452,6 +472,10 @@ $('sk').innerHTML=stack.map((g,i)=>{const k=C[i%4];return `<div class="card" sty
 const ic={phone:si.Mobile,web:si.Web,api:'<circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 11l6-4M9 13l6 4"/>',ui:'<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/>',fix:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',talk:'<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5 2 5 5"/>'};
 $('sv').innerHTML=services.map((s,i)=>{const k=C[i%4];return `<div class="card" style="--k:${k}"><div class="sq"><svg viewBox="0 0 24 24" fill="none" stroke="${dk(k)}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic[s[2]]}</svg></div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`}).join('');
 
+
+/* how I work */
+const hi={plan:'<path d="M9 4h6M9 4a2 2 0 0 0-2 2v0H5v15h14V6h-2a2 2 0 0 0-2-2M9 12h6M9 16h4"/>',build:si.Languages,review:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M8.5 11l2 2 3.5-4"/>',ship:'<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M9 13l-3-3 4-5c3-3 7-3 10-3 0 3 0 7-3 10l-5 4zM14 7.5a1.5 1.5 0 1 0 0 .01"/>'};
+$('how-steps').innerHTML=how.map((h,i)=>{const k=C[i%4];return `<li style="--k:${k}"><div class="sq"><svg viewBox="0 0 24 24" fill="none" stroke="${dk(k)}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${hi[h.i]}</svg></div><h3>${esc(h.t)}</h3><p>${esc(h.d)}</p><small>${esc(h.e)}</small></li>`}).join('');
 /* quotes */
 $('qs').innerHTML=quotes.map(q=>`<figure class="q${q.big?' big':''}" style="--k:${KC[q.k]}"><div><div class="mk">“</div><blockquote>${q.t.map(p=>`<p>${esc(p)}</p>`).join('')}</blockquote></div><figcaption><span class="av">${esc(ini(q.n))}</span><div class="nm">${esc(q.n)}<span>${esc(q.r)}</span><small>${esc(q.rel)}</small></div></figcaption></figure>`).join('');
 
