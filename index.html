@@ -147,6 +147,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid #2f6bff66;outline-offset:3p
 .pj.feat p{font-size:17px}
 .more{grid-column:1/-1;background:#fff;border:1px dashed #cfd4dd;border-radius:24px;padding:24px 28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center}
 .more h3{font-size:17px}
+@media(min-width:1021px){.more.sp2{grid-column:span 2;grid-template-columns:minmax(0,1fr);align-content:center}}
 .more .tags{margin:0}
 /* stack + services */
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -381,6 +382,7 @@ const services=[
 ];
 const projects=[
  {t:'Bima Sugam',d:'Government insurance platform. Led frontend delivery of the React Native app and React.js web portal to production.',tags:['React.js','React Native'],links:[['bimasugam.co.in','https://www.bimasugam.co.in/']]},
+ {t:'Bima Sugam Marketplace',m:'BM',d:'IRDAI-backed online insurance marketplace where people compare and buy life, health and general insurance from many insurers in one place. Part of my frontend delivery on the Bima Sugam platform.',tags:['React.js','Responsive web'],links:[['marketplace.bimasugam.co.in','https://marketplace.bimasugam.co.in/']]},
  {t:'Editorji and Editorji TV',d:'News app with continuous feature releases, plus a TV app built for large screens on WebOS.',tags:['React Native','React.js','WebOS'],links:[['Play Store','https://play.google.com/store/apps/details?id=com.app.editorji'],['App Store','https://apps.apple.com/us/app/editorji-latest-news-in-india/id1385353252']]},
  {t:'Hook app and Hook CMS',d:'Cross-platform app on Android and iOS, with a scalable content management dashboard behind it.',tags:['React Native','Next.js','TypeScript','Tailwind CSS'],links:[['Hook CMS','https://devcms.thehook.digital/']]},
  {t:'Grahaak field and distributor apps',d:'Enterprise CRM apps for field and distributor teams, with location tracking and notifications.',tags:['Android','Google Maps','FCM'],links:[['Play Store','https://play.google.com/store/apps/details?id=com.dm.crmdm_app']]},
@@ -427,8 +429,8 @@ $('jobs').innerHTML=jobs.map((j,i)=>`<article class="job" style="--k:${C[i%C.len
 /* work */
 const plat=p=>p.tags.some(t=>/Native|Android|Ionic/.test(t))?(p.tags.some(t=>/React\.js|Next/.test(t))?'Mobile + Web':'Mobile'):'Web';
 const main=projects.filter(p=>p.links.length),rest=projects.filter(p=>!p.links.length);
-$('pj').innerHTML=main.map((p,i)=>`<article class="pj${i===0?' feat':''}" style="--k:${C[i%C.length]}"><div class="cover"><span class="plat">${plat(p)}</span><span class="ap"><b>${esc(ini(p.t))}</b></span></div><div class="in"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div><div class="pl">${p.links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div></div></article>`).join('')
- +rest.map(p=>`<div class="more"><h3>${esc(p.t)}</h3><div class="tags">${p.d.replace(/\.$/,'').replace(' and ',', ').split(', ').map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>`).join('');
+$('pj').innerHTML=main.map((p,i)=>`<article class="pj${i===0?' feat':''}" style="--k:${C[i%C.length]}"><div class="cover"><span class="plat">${plat(p)}</span><span class="ap"><b>${esc(p.m||ini(p.t))}</b></span></div><div class="in"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div><div class="pl">${p.links.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div></div></article>`).join('')
+ +rest.map(p=>`<div class="more${(main.length+1)%3===1?' sp2':''}"><h3>${esc(p.t)}</h3><div class="tags">${p.d.replace(/\.$/,'').replace(' and ',', ').split(', ').map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>`).join('');
 
 /* stack */
 const si={Mobile:'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/>',Web:'<rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M2.5 9h19"/>',Languages:'<path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/>',Data:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>','Analytics and messaging':'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>','Tools and delivery':'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>'};
